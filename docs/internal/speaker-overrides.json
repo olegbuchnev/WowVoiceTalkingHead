@@ -2,20 +2,48 @@
   "schemaVersion": 1,
   "reason": "User decision 2026-10-16: the three OOX mechanical chickens are read by the narrator, regardless of the library voice label. Only their own quest roles are overridden; Oglethorpe Obnoticus retains his dialogue.",
   "givers": {
-    "648": { "expectedNPC": 7784, "narrator": true },
-    "836": { "expectedNPC": 7806, "narrator": true },
-    "2767": { "expectedNPC": 7807, "narrator": true }
+    "648": {
+      "expectedNPC": 7784,
+      "narrator": true
+    },
+    "836": {
+      "expectedNPC": 7806,
+      "narrator": true
+    },
+    "2767": {
+      "expectedNPC": 7807,
+      "narrator": true
+    }
   },
   "npcs": {
     "10181": {
       "race": "scourge",
       "sex": "female",
       "reason": "User decision 2026-10-19: Sylvanas belongs to scourge/female without voice-style subdivisions. Preserve this exact-NPC classification across library and appearance updates."
+    },
+    "267158": {
+      "race": null,
+      "sex": null,
+      "source": "https://www.wowhead.com/forever/ru/npc=267158",
+      "reason": "User review and exact NPC browser evidence 2026-11-30: display 142089 resolves to ravenlord model 948417, contradicting the Wayfarer dragon-female preset. Bird grouping and independent sex remain unconfirmed; preserve unknown category and sex until reviewed.",
+      "displayID": 142089,
+      "modelFileID": 948417,
+      "modelFile": "creature/ravenlord/ravenlord.m2",
+      "modelSource": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/142089.json"
     }
   },
   "finishers": {
-    "351": { "expectedNPC": 7784, "narrator": true },
-    "485": { "expectedNPC": 7806, "narrator": true },
-    "2766": { "expectedNPC": 7807, "narrator": true }
+    "351": {
+      "expectedNPC": 7784,
+      "narrator": true
+    },
+    "485": {
+      "expectedNPC": 7806,
+      "narrator": true
+    },
+    "2766": {
+      "expectedNPC": 7807,
+      "narrator": true
+    }
   }
 }

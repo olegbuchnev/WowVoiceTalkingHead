@@ -18,6 +18,17 @@ SUPPLEMENTS = ROOT / 'docs/internal/npc-appearance-supplements.json'
 CACHE = ROOT / 'artifacts/wowhead-appearances'
 
 
+def cache_fresh(entry, refresh=False):
+    if not entry:
+        return False
+    if entry['status'] == 'verified':
+        return True
+    # Transport failures say nothing about the NPC. Retry on a later run,
+    # rather than treating a week-old refusal as current evidence.
+    ttl = 3600 if entry['status'] in ('blocked', 'error') else 7 * 86400
+    return not refresh and time.time() - entry['checkedAt'] < ttl
+
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -98,23 +109,50 @@ def run():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--scope', choices=['voting', 'all'], default='voting')
     ap.add_argument('--apply', action='store_true', help='Persist verified supplements and regenerate shared data')
-    ap.add_argument('--refresh', action='store_true', help='Recheck cached negative results before their seven-day expiry')
+    ap.add_argument('--refresh', action='store_true', help='Recheck negative results before expiry (transport failures: one hour; unresolved pages: seven days)')
+    ap.add_argument('--html-dir', type=Path, help='Validate manually saved <npcID>.html pages before making network requests')
+    ap.add_argument('--offline', action='store_true', help='Read only saved pages and cached evidence; never request Wowhead')
     args = ap.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     selected = candidates(args.scope)
     report = {'startedAt': dt.datetime.now(dt.timezone.utc).isoformat(), 'scope': args.scope,
-              'total': len(selected), 'results': [], 'completed': False, 'applied': []}
+              'total': len(selected), 'results': [], 'completed': False, 'applied': [],
+              'networkRequests': 0}
     report_path = CACHE / f'{args.scope}-report.json'
     consecutive_errors = 0
+    network_stopped = 'Offline mode: no network requests' if args.offline else None
     for candidate in selected:
         npc_id = candidate['npcID']
         cached = CACHE / f'{npc_id}.json'
         entry = json.loads(cached.read_text(encoding='utf-8')) if cached.exists() else None
-        fresh = entry and (entry['status'] == 'verified' or (not args.refresh and time.time() - entry['checkedAt'] < 7 * 86400))
+        origin = 'cache'
+        local_page = args.html_dir / f'{npc_id}.html' if args.html_dir else None
+        if local_page and local_page.is_file():
+            origin = 'saved-page'
+            body = local_page.read_text(encoding='utf-8')
+            url = f'https://www.wowhead.com/forever/ru/npc={npc_id}'
+            entry = {'checkedAt': time.time(), 'status': 'unresolved'}
+            try:
+                supplement = parse_page(npc_id, body, url)
+                entry.update(status='verified', supplement=supplement, url=url,
+                             bodySHA256=hashlib.sha256(body.encode()).hexdigest())
+                (CACHE / f'{npc_id}.html').write_text(body, encoding='utf-8')
+            except ValueError as error:
+                entry['error'] = str(error)
+            if entry['status'] == 'verified':
+                save(cached, entry)
+        fresh = origin == 'saved-page' or cache_fresh(entry, args.refresh)
         if not fresh:
+            if network_stopped:
+                report['results'].append({**candidate, 'status': 'pending',
+                                          'origin': 'not-requested', 'reason': network_stopped})
+                save(report_path, report)
+                continue
+            origin = 'network'
             time.sleep(1)
             url = f'https://www.wowhead.com/forever/ru/npc={npc_id}'
             entry = {'checkedAt': time.time(), 'status': 'error'}
+            report['networkRequests'] += 1
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30) as response:
                     body = response.read().decode('utf-8')
@@ -138,14 +176,16 @@ def run():
             verified = parse_page(npc_id, body, entry['url'])
             verified['verifiedOn'] = entry['supplement']['verifiedOn']
             entry['supplement'] = verified
-        report['results'].append({**candidate, **entry})
-        consecutive_errors = consecutive_errors + 1 if entry['status'] in ('error', 'blocked') else 0
-        print(f"[{len(report['results'])}/{len(selected)}] {npc_id}: {entry['status']}", flush=True)
+        report['results'].append({**candidate, **entry, 'origin': origin})
+        if origin == 'network':
+            consecutive_errors = consecutive_errors + 1 if entry['status'] in ('error', 'blocked') else 0
+        print(f"[{len(report['results'])}/{len(selected)}] {npc_id}: {entry['status']} ({origin})", flush=True)
         save(report_path, report)
         if entry['status'] == 'blocked' or consecutive_errors >= 3:
-            report['stoppedReason'] = 'Remote blocking or repeated network errors; resume later without bypassing restrictions'
-            break
-    report['completed'] = not report.get('stoppedReason') and len(report['results']) == len(selected)
+            network_stopped = f"Network paused after {origin} failure for NPC {npc_id}; saved evidence can still be processed"
+            report['stoppedReason'] = network_stopped
+    report['completed'] = all(e['status'] not in ('pending', 'blocked', 'error') for e in report['results'])
+    report['finishedAt'] = dt.datetime.now(dt.timezone.utc).isoformat()
     if args.apply:
         backup = CACHE / ('before-' + dt.datetime.now().strftime('%Y%m%d-%H%M%S-%f'))
         backup.mkdir()

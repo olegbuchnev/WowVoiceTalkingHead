@@ -28,5 +28,9 @@ assert.equal(select(next,initial).groups['human/male'].npcID,1,'Reclassified rep
 next.npcs[7]={race:'unknown',sex:'male',displayID:77};
 assert.equal(select(next,initial).groups['unknown/male'].npcID,7,'Newly available real portrait replaces the missing-display fallback');
 const current=generate(dataTable(require('path').join(__dirname,'../src/Speakers.lua')),true);
-assert(Object.values(current.groups).every(n=>n.displayID>0),'Every current category has a real portrait');
+assert.deepEqual(Object.entries(current.groups).filter(([,n])=>!n.displayID).map(([key])=>key),
+  [],'All current group representatives have verified appearances');
+assert(!current.groups['dragon/female'],'Rejected dragon voice preset cannot create a portrait group');
+assert.equal(current.groups['dryad/female'].npcID,248367);
+assert.equal(current.groups['dryad/female'].displayID,2722);
 console.log('PASS: fixed popular NPC portraits, safe fallbacks, no empty groups, automatic additions and reclassification.');

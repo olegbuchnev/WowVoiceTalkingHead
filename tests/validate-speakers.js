@@ -50,6 +50,14 @@ assert.equal(updatedManual.database.npcs[10181].race,'scourge','User category su
 assert.equal(updatedManual.database.npcs[10181].sex,'female');
 assert.equal(updatedManual.database.npcs[10181].displayID,1258,'Manual category does not freeze the portrait');
 assert.equal(updatedManual.origins.npcs[10181].sex,'manual-npc-category');
+manualInputs.speakerOverrides.npcs[10181]={race:null,sex:null,reason:'Reviewed model contradicts the voice preset'};
+const uncertainManual=merge(manualInputs);
+assert.equal(uncertainManual.database.npcs[10181].race,undefined);
+assert.equal(uncertainManual.database.npcs[10181].sex,undefined);
+assert.equal(uncertainManual.database.npcs[10181].displayID,1258,'Clearing unverified categories preserves the appearance');
+delete manualInputs.speakerOverrides.npcs[10181].race;
+assert.throws(()=>merge(manualInputs),/Invalid NPC category override/,'Clearing requires explicit null');
+manualInputs.speakerOverrides.npcs[10181].race=null;
 manualInputs.speakerOverrides.npcs[999999]={race:'scourge',sex:'female',reason:'Missing NPC'};
 assert.throws(()=>merge(manualInputs),/Invalid NPC category override/,'Stale NPC IDs must not silently create phantom speakers');
 const fireInputs=structuredClone(inputs);
@@ -325,14 +333,40 @@ for (const id of [10321,9459,10740,15192,13020]) {
 for (const id of [5353,10976,10929]) assert.equal(current.npcs[id].race,'bloodelf','Verified elf appearances override dragon voices');
 assert.equal(current.npcs[10929].sex,'female');
 assert.equal(current.npcs[10929].displayID,10199,'Haleh retains her elf appearance');
+assert.equal(current.npcs[222478].race,'nightelf','Exact display 7603 confirms the sentinel race');
+assert.equal(current.npcs[222478].sex,'female','ClassicPlus Character.Gender confirms the sentinel sex');
+assert.equal(current.npcs[247473].race,'goblin');
+assert.equal(current.npcs[247473].sex,'female');
+assert.equal(current.npcs[248367].race,'dryad','Verified display 2722 belongs to the approved dryad category');
+assert.equal(current.npcs[248367].sex,'female');
+assert.equal(current.npcs[255683].race,undefined,'Unidentified model 124036 remains unclassified');
 assert.equal(current.npcs[253285].race,'skyborne','Actual Skyborne remain separate from dragons');
 const rankingGroups=require('../server/voice-vote/src/main/resources/ranking-groups.json');
+assert(rankingGroups.some(group=>group.race==='dryad' && group.sex==='female'), 'Hyacinth creates a populated dryad group');
 const populatedGroups=[...new Set([...Object.values(current.givers),...Object.values(current.finishers)]
   .filter(role=>!role.narrator && !role.itemID && !role.objectID).map(role=>current.npcs[role.npcID])
   .filter(npc=>npc?.race && ['male','female'].includes(npc.sex)).map(npc=>npc.race+'/'+npc.sex))].sort();
 assert.deepEqual(rankingGroups.map(group=>group.race+'/'+group.sex).sort(),populatedGroups,
   'Server ranking registry must contain every populated group and no empty categories');
-assert(!rankingGroups.some(group=>group.race==='dragon' && group.sex==='female'));
+assert.equal(current.npcs[267158].race,undefined,'Reviewed avian appearance invalidates the dragon voice preset');
+assert.equal(current.npcs[267158].sex,undefined,'Rejected voice preset cannot supply unverified sex');
+assert.equal(current.npcs[267158].displayID,142089,'Exact NPC evidence retains the ravenlord portrait');
+assert.equal(current.npcs[258935].race,'human');
+assert.equal(current.npcs[258935].sex,'male');
+assert.equal(current.npcs[260383].race,'orc');
+assert.equal(current.npcs[260383].sex,'female');
+assert.equal(current.npcs[259158].race,'gnoll','Verified gnoll belongs to the approved separate category');
+assert.equal(current.npcs[259158].sex,'male','Independent sex survives species correction');
+for(const id of [260825,268168]) {
+  assert.equal(current.npcs[id].race,'harpy');
+  assert.equal(current.npcs[id].sex,'female');
+}
+assert(rankingGroups.some(g=>g.race==='gnoll'&&g.sex==='male'));
+assert(rankingGroups.some(g=>g.race==='harpy'&&g.sex==='female'));
+for(const id of [264089,265586]) assert.equal(current.npcs[id].race,'dryad');
+assert.equal(current.givers[96939].npcID,267158);
+assert(!rankingGroups.some(group=>group.race==='dragon' && group.sex==='female'),
+  'A voice preset alone must not recreate the rejected female dragon group');
 assert(!rankingGroups.some(group=>group.race==='child'),'Unrelated ambient children must not create quest ranking groups');
 for(const race of ['human_child','orc_child']) for(const sex of ['male','female'])
   assert(rankingGroups.some(group=>group.race===race && group.sex===sex),'Children with quest roles retain their race/sex group');

@@ -1,5 +1,86 @@
 # Timeweb Cloud deployment
 
+## Completed Wowhead evidence collection (deployed 2026-11-30)
+
+All 116 requested NPC pages are verified; imported the remaining 82 appearances.
+All 1,675 real voting NPCs now map to display/model metadata. Retained 4,758
+comparisons and 13,499 recording identities; changed 197 NPC cards, no text/audio
+changes. Added approved `gnoll/male` and `harpy/female` groups: 41 total.
+Jereman (267158) now has his verified ravenlord portrait, with unknown category
+and sex instead of the incorrect female dragon preset.
+
+Fixed the local viewer's absent shoulder selection: a missing side no longer
+requests `0.m2`; existing equipment geometry/textures remain intact. Both API
+and web use `wowhead-final-20261130` images. Transferred 466 additional model
+resources and installed 421 verified packs, zero unsupported/failed packs.
+Full final offline verification: 1,616/1,617 portraits ready; only the existing
+quest 97290 camera fallback remains. Public Firefox checks confirmed catalogue,
+ranking groups, audio/model hashes, six portraits and playback, with no real ballots.
+
+Preserved all 1,594 votes and 1,461 previous comparison rows. The intermediate
+39-group publication completed remotely after local cancellation; the next guard
+detected it, and the final update used that verified state as its baseline.
+Intermediate backup: `/srv/talkinghead/backups/wowhead-final-20261130-20261129-235721`.
+Final backup: `/srv/talkinghead/backups/wowhead-final-20261130-20261130-002037`.
+Final rollback uses the latter catalogue/model manifests and saved image IDs
+or the `before-wowhead-final-20261130` API/web tags, preserving live votes.
+
+Final addon ranking: `2026-11-30T00:21:37.087843267Z`, 41 groups; deployed into
+Forever with all 46 source files verified byte-for-byte. Details and remaining
+classification questions: [final report](../../docs/internal/wowhead-2026-11-30-final.md).
+Evidence: `artifacts/voice-vote-deploy/updates/wowhead-final-20261130/` and
+`artifacts/review/wowhead-20261130-final/`.
+
+## Verified Wowhead appearances and NPC category correction (deployed 2026-11-30)
+
+Imported 34 browser-verified NPC appearances. Retained 4,758 comparisons and
+13,499 recording identities; updated 76 NPC cards with no text/audio changes.
+Added `dryad/female` for Hyacinth (248367, display 2722), removed the erroneous
+`dragon/female` group inferred from NPC 267158's Wayfarer voice preset.
+The API registry contains 39 populated groups. 82 NPC pages remain unverified
+after the browser collector stopped on HTTP 405; no missing data was guessed.
+
+Full offline verification completed: 1,548/1,549 portraits ready, only the known
+quest 97290 camera fallback. Installed 402 verified packs and 253 additional
+model files; no new failures or unsupported packs. Public Firefox checks passed
+catalogue equality, audio/model hashes, playback and five updated portraits.
+All 1,594 votes and 1,461 previous comparison rows were preserved.
+
+Backup: `/srv/talkinghead/backups/wowhead-20261130-20261129-232008`.
+API image: `talkinghead-vote-server:wowhead-20261130`; web image unchanged.
+Rollback uses the backup catalogue/model manifests and
+`talkinghead-vote-server:before-wowhead-20261130`, preserving the live votes.
+Final addon ranking: `2026-11-29T23:21:13.808019978Z`, 39 groups; installed into
+Forever with all 46 source files verified byte-for-byte.
+
+Pins still uses the verified `0242d32...` snapshot: the newer `d707944...` commit
+removed generated database files and requires a new source acquisition adapter.
+See the [evidence and validation report](../../docs/internal/wowhead-2026-11-30.md).
+Deployment evidence: `artifacts/voice-vote-deploy/updates/wowhead-20261130/`.
+
+## WayfarerRU 1.3.0 / voice packs 3.5.0 (deployed 2026-11-29)
+
+Published 4,758 comparisons and 13,499 recording identities. Added 568 comparisons
+and streamed 4,679 new identities directly from installed libraries, retaining
+existing audio paths. Updated Quest Pins to contract 5 and the API registry to
+39 groups, including the newly populated female dragon group.
+
+Full offline validation: 1,521/1,522 portraits ready; only the documented quest
+97290 camera fallback remains. Installed 392 verified optimized models and
+569 additional model files; zero unsupported packs. Public Firefox checks
+confirmed catalogue equality, audio playback/hashes, portraits and packed model
+hashes without submitting production ballots.
+
+All 1,594 votes and 1,461 prior comparison rows were preserved. Backup:
+`/srv/talkinghead/backups/wayfarer-20261129-20261129-080449`.
+API image: `talkinghead-vote-server:wayfarer-20261129`; web image unchanged.
+Rollback restores the backup catalogue/model manifests and retags
+`talkinghead-vote-server:before-wayfarer-20261129` as the configured API image,
+preserving live votes and added audio. See the
+[import and validation report](../../docs/internal/wayfarer-2026-11-29.md).
+
+Evidence: `artifacts/voice-vote-deploy/updates/wayfarer-20261129/`.
+
 ## CatQuest / Voices 2.0.0 (deployed 2026-11-17)
 
 Published 537 changed recording identities and three text corrections; retained

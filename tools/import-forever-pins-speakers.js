@@ -7,7 +7,8 @@ function collect(directory, commit) {
   const file = path.join(directory,'ForeverQuests.lua'), metadata = dataTable(path.join(directory,'Metadata.lua'),'Metadata');
   const quests = dataTable(file,'Quests'), givers = {}, finishers = {};
   const questie = metadata.source === 'QuestieDB-Forever';
-  if ((questie ? metadata.contractVersion !== 4 : metadata.source !== 'ATTWoWAddon/AllTheThings')
+  // Contracts 4 and 5 retain qg/qgs and separate NPC/object turn-in lists.
+  if ((questie ? ![4, 5].includes(metadata.contractVersion) : metadata.source !== 'ATTWoWAddon/AllTheThings')
       || Object.keys(quests).length !== metadata.questCount) throw Error('Unexpected Pins schema/count');
   if (questie && (!/^[a-f0-9]{40}$/.test(metadata.artifactCommit || '')
       || !/^[a-f0-9]{64}$/.test(metadata.artifactSHA256 || '')
@@ -36,7 +37,7 @@ function collect(directory, commit) {
   }
   if (questie && turnInCount !== metadata.turnInCount) throw Error('Unexpected Pins turn-in count');
   return {schemaVersion:1, source:'https://github.com/TylerAkins/forever-quest-markers', commit,
-    ...(questie ? {databaseSource:metadata.source, contractVersion:4, artifactCommit:metadata.artifactCommit,
+    ...(questie ? {databaseSource:metadata.source, contractVersion:metadata.contractVersion, artifactCommit:metadata.artifactCommit,
       artifactSHA256:metadata.artifactSHA256, policyCommit:metadata.policyCommit, finishers}
       : {attCommit:metadata.attCommit}),
     metadataSHA256:sha256(fs.readFileSync(path.join(directory,'Metadata.lua'))),

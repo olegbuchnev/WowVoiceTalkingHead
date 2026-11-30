@@ -17,6 +17,11 @@ try {
   assert.equal(result.contractVersion,4);
   assert.equal(result.artifactCommit,commit);
   fixture(records, ',contractVersion=5');
+  const v5 = collect(directory,commit);
+  assert.equal(v5.contractVersion,5);
+  assert.deepEqual(v5.givers,result.givers);
+  assert.deepEqual(v5.finishers,result.finishers);
+  fixture(records, ',contractVersion=6');
   assert.throws(()=>collect(directory,commit),/schema/);
   fixture(records, ',turnInCount=4');
   assert.throws(()=>collect(directory,commit),/turn-in count/);
@@ -30,7 +35,7 @@ try {
   assert.throws(()=>collect(directory,commit),/schema/);
   fixture(records, '', 'ATTWoWAddon/AllTheThings');
   assert.equal(collect(directory,commit).finishers,undefined);
-  console.log('PASS: Pins v4 provenance, separate giver/finisher NPCs, object namespace, ambiguity, invalid contracts and legacy ATT');
+  console.log('PASS: Pins v4/v5 provenance, separate giver/finisher NPCs, object namespace, ambiguity, invalid contracts and legacy ATT');
 } finally {
   assert.equal(path.dirname(directory),path.resolve(os.tmpdir()));
   assert(path.basename(directory).startsWith('talkinghead-pins-'));

@@ -44,7 +44,7 @@ for(const quest of catalogue.quests) {
 // An adapter or camera change invalidates readiness, but reuses downloaded files.
 const sourceFiles=['web/voice-vote/src/model.js','web/voice-vote/src/portrait-camera.js',
   'web/voice-vote/src/portrait-light.js','web/voice-vote/portrait-camera.mjs',
-  'web/voice-vote/viewer-lighting.mjs','web/voice-vote/native-camera-samples.json',
+  'web/voice-vote/viewer-lighting.mjs','web/voice-vote/viewer-equipment.mjs','web/voice-vote/native-camera-samples.json',
   'src/CameraProfiles.lua','src/CameraModels.lua'];
 const fingerprint=hash(Buffer.concat([Buffer.from('portrait-cache-v1'),...sourceFiles.map(f=>fs.readFileSync(path.join(repo,f)))]));
 const manifestPath=path.join(cache,'manifest.json');

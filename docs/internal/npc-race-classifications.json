@@ -1,112 +1,258 @@
 {
   "schemaVersion": 1,
   "appearances": {
-    "4494": { "race": "bloodelf", "modelFileID": 1100087 },
-    "11394": { "race": "bloodelf", "modelFileID": 1100087 },
-    "10199": { "race": "bloodelf", "modelFileID": 1100258 },
-    "6374": {"race": "dragon", "modelFileID": 123636},
-    "2552": {"race": "dragon", "modelFileID": 123543},
-    "6293": {"race": "dragon", "modelFileID": 123610},
-    "2719": {"race": "dragon", "modelFileID": 123459},
-    "13992": {"race": "dragon", "modelFileID": 123459},
-    "1258": { "race": "centaur", "modelFileID": 123170 },
-    "9445": { "race": "centaur", "modelFileID": 123170, "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/9445.json", "verifiedOn": "2026-10-18" },
-    "1346": { "race": "quilboar", "modelFileID": 125497 },
-    "1918": { "race": "mountain_giant", "modelFileID": 124952 },
-    "6589": { "race": "stone_construct", "modelFileID": 126072 },
-    "221": { "race": "human_child", "modelFileID": 124495 },
-    "257": { "race": "human_child", "modelFileID": 124456 },
-    "262": { "race": "human_child", "modelFileID": 124495 },
-    "338": { "race": "human_child", "modelFileID": 124495 },
-    "10445": { "race": "human_child", "modelFileID": 124456 },
-    "14589": { "race": "orc_child", "modelFileID": 125367 },
-    "14616": { "race": "orc_child", "modelFileID": 125362 },
-    "8611": { "race": "dreadlord", "modelFileID": 123673 },
-    "11658": { "race": "dreadlord", "modelFileID": 123673 },
-    "1010": { "race": "furbolg", "modelFileID": 124118 },
-    "1012": { "race": "furbolg", "modelFileID": 124118 },
-    "5851": { "race": "furbolg", "modelFileID": 124118 },
-    "6829": { "race": "furbolg", "modelFileID": 124118 },
-    "11363": { "race": "furbolg", "modelFileID": 124118 },
-    "1455": { "race": "ancient", "modelFileID": 122893 },
-    "11362": { "race": "ancient", "modelFileID": 122895 },
-    "14567": { "race": "ancient", "modelFileID": 122893 },
-    "143127": { "race": "ancient", "modelFileID": 122895 }
+    "221": {
+      "race": "human_child",
+      "modelFileID": 124495
+    },
+    "257": {
+      "race": "human_child",
+      "modelFileID": 124456
+    },
+    "262": {
+      "race": "human_child",
+      "modelFileID": 124495
+    },
+    "269": {
+      "race": "gnoll",
+      "modelFileID": 124173,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/269.json",
+      "evidence": "Exact NPC browser evidence and model file identity verified; user approved the separate species category. Preserve independently recorded NPC sex."
+    },
+    "338": {
+      "race": "human_child",
+      "modelFileID": 124495
+    },
+    "1010": {
+      "race": "furbolg",
+      "modelFileID": 124118
+    },
+    "1012": {
+      "race": "furbolg",
+      "modelFileID": 124118
+    },
+    "1237": {
+      "race": "harpy",
+      "modelFileID": 124329,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/1237.json",
+      "evidence": "Exact NPC browser evidence and model file identity verified; user approved the separate species category. Preserve independently recorded NPC sex."
+    },
+    "1258": {
+      "race": "centaur",
+      "modelFileID": 123170
+    },
+    "1346": {
+      "race": "quilboar",
+      "modelFileID": 125497
+    },
+    "1455": {
+      "race": "ancient",
+      "modelFileID": 122893
+    },
+    "1918": {
+      "race": "mountain_giant",
+      "modelFileID": 124952
+    },
+    "2552": {
+      "race": "dragon",
+      "modelFileID": 123543
+    },
+    "2719": {
+      "race": "dragon",
+      "modelFileID": 123459
+    },
+    "2722": {
+      "race": "dryad",
+      "modelFileID": 123698,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/2722.json",
+      "evidence": "NPC 248367 browser evidence confirms display 2722; Model=123698. User approved a separate dryad group. Preserve independently sourced sex."
+    },
+    "4494": {
+      "race": "bloodelf",
+      "modelFileID": 1100087
+    },
+    "5851": {
+      "race": "furbolg",
+      "modelFileID": 124118
+    },
+    "6293": {
+      "race": "dragon",
+      "modelFileID": 123610
+    },
+    "6374": {
+      "race": "dragon",
+      "modelFileID": 123636
+    },
+    "6589": {
+      "race": "stone_construct",
+      "modelFileID": 126072
+    },
+    "6829": {
+      "race": "furbolg",
+      "modelFileID": 124118
+    },
+    "7603": {
+      "race": "nightelf",
+      "sex": "female",
+      "modelFileID": 921844,
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/7603.json",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact NPC page provides displayID; ClassicPlus Character.Race/Gender/ChrModelId and character metadata confirm the model and female sex (Gender=1)."
+    },
+    "8611": {
+      "race": "dreadlord",
+      "modelFileID": 123673
+    },
+    "9445": {
+      "race": "centaur",
+      "modelFileID": 123170,
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/9445.json",
+      "verifiedOn": "2026-10-18"
+    },
+    "10199": {
+      "race": "bloodelf",
+      "modelFileID": 1100258
+    },
+    "10445": {
+      "race": "human_child",
+      "modelFileID": 124456
+    },
+    "10747": {
+      "race": "goblin",
+      "sex": "male",
+      "modelFileID": 119376,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/10747.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=9, Gender=0, ChrModelId=17; model path independently identified in the pinned listfile."
+    },
+    "11362": {
+      "race": "ancient",
+      "modelFileID": 122895
+    },
+    "11363": {
+      "race": "furbolg",
+      "modelFileID": 124118
+    },
+    "11394": {
+      "race": "bloodelf",
+      "modelFileID": 1100087
+    },
+    "11658": {
+      "race": "dreadlord",
+      "modelFileID": 123673
+    },
+    "13992": {
+      "race": "dragon",
+      "modelFileID": 123459
+    },
+    "14567": {
+      "race": "ancient",
+      "modelFileID": 122893
+    },
+    "14589": {
+      "race": "orc_child",
+      "modelFileID": 125367
+    },
+    "14616": {
+      "race": "orc_child",
+      "modelFileID": 125362
+    },
+    "128127": {
+      "race": "harpy",
+      "modelFileID": 124329,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/128127.json",
+      "evidence": "Exact NPC browser evidence and model file identity verified; user approved the separate species category. Preserve independently recorded NPC sex."
+    },
+    "130538": {
+      "race": "goblin",
+      "sex": "female",
+      "modelFileID": 119369,
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/130538.json",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact NPC page provides displayID; ClassicPlus Character.Race/Gender/ChrModelId and character metadata confirm the model and female sex (Gender=1)."
+    },
+    "139863": {
+      "race": "human",
+      "sex": "male",
+      "modelFileID": 1011653,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/139863.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=1, Gender=0, ChrModelId=1; model path independently identified in the pinned listfile."
+    },
+    "141205": {
+      "race": "human",
+      "sex": "male",
+      "modelFileID": 1011653,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/141205.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=1, Gender=0, ChrModelId=1; model path independently identified in the pinned listfile."
+    },
+    "142414": {
+      "race": "orc",
+      "sex": "male",
+      "modelFileID": 917116,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/142414.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=2, Gender=0, ChrModelId=3; model path independently identified in the pinned listfile."
+    },
+    "142827": {
+      "race": "orc",
+      "sex": "female",
+      "modelFileID": 949470,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/142827.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=2, Gender=1, ChrModelId=4; model path independently identified in the pinned listfile."
+    },
+    "143127": {
+      "race": "ancient",
+      "modelFileID": 122895
+    },
+    "143715": {
+      "race": "tauren",
+      "sex": "female",
+      "modelFileID": 986648,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/143715.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=6, Gender=1, ChrModelId=12; model path independently identified in the pinned listfile."
+    },
+    "144257": {
+      "race": "human",
+      "sex": "male",
+      "modelFileID": 1011653,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/144257.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=1, Gender=0, ChrModelId=1; model path independently identified in the pinned listfile."
+    },
+    "144280": {
+      "race": "human",
+      "sex": "male",
+      "modelFileID": 1011653,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/144280.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=1, Gender=0, ChrModelId=1; model path independently identified in the pinned listfile."
+    },
+    "144348": {
+      "race": "dwarf",
+      "sex": "female",
+      "modelFileID": 950080,
+      "verifiedOn": "2026-11-30",
+      "source": "https://wow.zamimg.com/modelviewer/classicplus/meta/npc/144348.json",
+      "evidence": "Exact NPC browser evidence; Character.Race=3, Gender=1, ChrModelId=6; model path independently identified in the pinned listfile."
+    }
   },
   "models": {
-    "1100087": {
-      "race": "bloodelf",
-      "file": "character/bloodelf/male/bloodelfmale_hd.m2",
+    "119369": {
+      "race": "goblin",
+      "file": "character/goblin/female/goblinfemale.m2",
       "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
     },
-    "1100258": {
-      "race": "bloodelf",
-      "file": "character/bloodelf/female/bloodelffemale_hd.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123636": {
-      "race": "dragon",
-      "file": "creature/drake/drake.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123543": {
-      "race": "dragon",
-      "file": "creature/dragonspawn/dragonspawn.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123610": {
-      "race": "dragon",
-      "file": "creature/dragonwhelp/dragonwhelp.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123459": {
-      "race": "dragon",
-      "file": "creature/dragon/dragon.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123170": {
-      "race": "centaur",
-      "file": "creature/centaur/centaur.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "125497": {
-      "race": "quilboar",
-      "file": "creature/quillboar/quillboar.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "124952": {
-      "race": "mountain_giant",
-      "file": "creature/mountaingiant/mountaingiant.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "126072": {
-      "race": "stone_construct",
-      "file": "creature/stonekeeper/stonekeeper.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "124495": {
-      "race": "human_child",
-      "file": "creature/humanmalekid/humanmalekid.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "124456": {
-      "race": "human_child",
-      "file": "creature/humanfemalekid/humanfemalekid.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "125367": {
-      "race": "orc_child",
-      "file": "creature/orcmalekid/orcmalekid.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "125362": {
-      "race": "orc_child",
-      "file": "creature/orcfemalekid/orcfemalekid.m2",
-      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
-    },
-    "123673": {
-      "race": "dreadlord",
-      "file": "creature/dreadlord/dreadlord.m2",
+    "119376": {
+      "race": "goblin",
+      "file": "character/goblin/male/goblinmale.m2",
       "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
     },
     "122893": {
@@ -119,9 +265,129 @@
       "file": "creature/ancientofwar/ancientofwar.m2",
       "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
     },
+    "123170": {
+      "race": "centaur",
+      "file": "creature/centaur/centaur.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123459": {
+      "race": "dragon",
+      "file": "creature/dragon/dragon.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123543": {
+      "race": "dragon",
+      "file": "creature/dragonspawn/dragonspawn.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123610": {
+      "race": "dragon",
+      "file": "creature/dragonwhelp/dragonwhelp.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123636": {
+      "race": "dragon",
+      "file": "creature/drake/drake.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123673": {
+      "race": "dreadlord",
+      "file": "creature/dreadlord/dreadlord.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "123698": {
+      "race": "dryad",
+      "file": "creature/dryad/dryad.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
     "124118": {
       "race": "furbolg",
       "file": "creature/furbolg/furbolg.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "124173": {
+      "race": "gnoll",
+      "file": "creature/gnoll/gnoll.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "124329": {
+      "race": "harpy",
+      "file": "creature/harpy/harpy.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "124456": {
+      "race": "human_child",
+      "file": "creature/humanfemalekid/humanfemalekid.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "124495": {
+      "race": "human_child",
+      "file": "creature/humanmalekid/humanmalekid.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "124952": {
+      "race": "mountain_giant",
+      "file": "creature/mountaingiant/mountaingiant.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "125362": {
+      "race": "orc_child",
+      "file": "creature/orcfemalekid/orcfemalekid.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "125367": {
+      "race": "orc_child",
+      "file": "creature/orcmalekid/orcmalekid.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "125497": {
+      "race": "quilboar",
+      "file": "creature/quillboar/quillboar.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "126072": {
+      "race": "stone_construct",
+      "file": "creature/stonekeeper/stonekeeper.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "917116": {
+      "race": "orc",
+      "file": "character/orc/male/orcmale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "921844": {
+      "race": "nightelf",
+      "file": "character/nightelf/female/nightelffemale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "949470": {
+      "race": "orc",
+      "file": "character/orc/female/orcfemale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "950080": {
+      "race": "dwarf",
+      "file": "character/dwarf/female/dwarffemale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "986648": {
+      "race": "tauren",
+      "file": "character/tauren/female/taurenfemale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "1011653": {
+      "race": "human",
+      "file": "character/human/male/humanmale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "1100087": {
+      "race": "bloodelf",
+      "file": "character/bloodelf/male/bloodelfmale_hd.m2",
+      "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
+    },
+    "1100258": {
+      "race": "bloodelf",
+      "file": "character/bloodelf/female/bloodelffemale_hd.m2",
       "source": "https://github.com/wowdev/wow-listfile/releases/tag/202609242243"
     }
   },

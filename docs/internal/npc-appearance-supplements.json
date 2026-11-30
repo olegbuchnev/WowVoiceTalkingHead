@@ -651,6 +651,817 @@
       "verifiedOn": "2026-10-13",
       "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
       "nameRu": "Джин'рок Разрушитель"
+    },
+    "13085": {
+      "displayID": 13150,
+      "source": "https://www.wowhead.com/forever/ru/npc=13085",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Мирокос Тихоступ"
+    },
+    "40833": {
+      "displayID": 32086,
+      "source": "https://www.wowhead.com/forever/ru/npc=40833",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тиала Белая Грива"
+    },
+    "41861": {
+      "displayID": 32612,
+      "source": "https://www.wowhead.com/forever/ru/npc=41861",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Файран Эльтас"
+    },
+    "216289": {
+      "displayID": 1460,
+      "source": "https://www.wowhead.com/forever/ru/npc=216289",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Орокай"
+    },
+    "217412": {
+      "displayID": 117088,
+      "source": "https://www.wowhead.com/forever/ru/npc=217412",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Амариллис Уэбб"
+    },
+    "222478": {
+      "displayID": 7603,
+      "source": "https://www.wowhead.com/forever/ru/npc=222478",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Часовой Кельдара Солнечный Клинок"
+    },
+    "228216": {
+      "displayID": 121863,
+      "source": "https://www.wowhead.com/forever/ru/npc=228216",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Нами"
+    },
+    "235906": {
+      "displayID": 6829,
+      "source": "https://www.wowhead.com/forever/ru/npc=235906",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Старейшина Шипохруст"
+    },
+    "235909": {
+      "displayID": 3028,
+      "source": "https://www.wowhead.com/forever/ru/npc=235909",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Фурза"
+    },
+    "236573": {
+      "displayID": 1012,
+      "source": "https://www.wowhead.com/forever/ru/npc=236573",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Привратник Грознорев"
+    },
+    "243815": {
+      "displayID": 129087,
+      "source": "https://www.wowhead.com/forever/ru/npc=243815",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Себелия"
+    },
+    "243855": {
+      "displayID": 129101,
+      "source": "https://www.wowhead.com/forever/ru/npc=243855",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Торон Каменное Копыто"
+    },
+    "244425": {
+      "displayID": 6826,
+      "source": "https://www.wowhead.com/forever/ru/npc=244425",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Матриарх из племени Древокожих"
+    },
+    "244511": {
+      "displayID": 129258,
+      "source": "https://www.wowhead.com/forever/ru/npc=244511",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Зет'ган"
+    },
+    "244512": {
+      "displayID": 136513,
+      "source": "https://www.wowhead.com/forever/ru/npc=244512",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Ортак Ломгок"
+    },
+    "244517": {
+      "displayID": 129260,
+      "source": "https://www.wowhead.com/forever/ru/npc=244517",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сефира Эвербрайт"
+    },
+    "247473": {
+      "displayID": 130538,
+      "source": "https://www.wowhead.com/forever/ru/npc=247473",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Изви Златопшик"
+    },
+    "248366": {
+      "displayID": 131608,
+      "source": "https://www.wowhead.com/forever/ru/npc=248366",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Разломий"
+    },
+    "248367": {
+      "displayID": 2722,
+      "source": "https://www.wowhead.com/forever/ru/npc=248367",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Гиацинт"
+    },
+    "248419": {
+      "displayID": 262,
+      "source": "https://www.wowhead.com/forever/ru/npc=248419",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Мирт"
+    },
+    "249052": {
+      "displayID": 143127,
+      "source": "https://www.wowhead.com/forever/ru/npc=249052",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сухобород"
+    },
+    "249234": {
+      "displayID": 143434,
+      "source": "https://www.wowhead.com/forever/ru/npc=249234",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Джохун \"Зуботык\" Диллас"
+    },
+    "249235": {
+      "displayID": 142809,
+      "source": "https://www.wowhead.com/forever/ru/npc=249235",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кайлена Шепот Ключей"
+    },
+    "249853": {
+      "displayID": 11363,
+      "source": "https://www.wowhead.com/forever/ru/npc=249853",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сказитель Нок"
+    },
+    "249968": {
+      "displayID": 136119,
+      "source": "https://www.wowhead.com/forever/ru/npc=249968",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Хназ Огнепых"
+    },
+    "252155": {
+      "displayID": 137817,
+      "source": "https://www.wowhead.com/forever/ru/npc=252155",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Миротворец Вааниэл"
+    },
+    "253372": {
+      "displayID": 136839,
+      "source": "https://www.wowhead.com/forever/ru/npc=253372",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Мертвый сектант"
+    },
+    "253844": {
+      "displayID": 137871,
+      "source": "https://www.wowhead.com/forever/ru/npc=253844",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Валенния Штормовой Кулак"
+    },
+    "254131": {
+      "displayID": 32245,
+      "source": "https://www.wowhead.com/forever/ru/npc=254131",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Повелитель небес Омнурон"
+    },
+    "254674": {
+      "displayID": 138335,
+      "source": "https://www.wowhead.com/forever/ru/npc=254674",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Вещедрев"
+    },
+    "254915": {
+      "displayID": 128216,
+      "source": "https://www.wowhead.com/forever/ru/npc=254915",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тизали Ворона"
+    },
+    "255038": {
+      "displayID": 144574,
+      "source": "https://www.wowhead.com/forever/ru/npc=255038",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Ветеран Третьей войны"
+    },
+    "255151": {
+      "displayID": 138665,
+      "source": "https://www.wowhead.com/forever/ru/npc=255151",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Рилин Каменный Шип"
+    },
+    "255683": {
+      "displayID": 139029,
+      "source": "https://www.wowhead.com/forever/ru/npc=255683",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Шалла'кал"
+    },
+    "255693": {
+      "displayID": 139043,
+      "source": "https://www.wowhead.com/forever/ru/npc=255693",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кала'т"
+    },
+    "255894": {
+      "displayID": 139284,
+      "source": "https://www.wowhead.com/forever/ru/npc=255894",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Хозяйка таверны Звебряц"
+    },
+    "255897": {
+      "displayID": 139287,
+      "source": "https://www.wowhead.com/forever/ru/npc=255897",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Фриз Искродох"
+    },
+    "256222": {
+      "displayID": 139519,
+      "source": "https://www.wowhead.com/forever/ru/npc=256222",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кетарас"
+    },
+    "256438": {
+      "displayID": 139626,
+      "source": "https://www.wowhead.com/forever/ru/npc=256438",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Халлиган Тернер"
+    },
+    "256626": {
+      "displayID": 6826,
+      "source": "https://www.wowhead.com/forever/ru/npc=256626",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Феннар Моховая Грива"
+    },
+    "256627": {
+      "displayID": 6826,
+      "source": "https://www.wowhead.com/forever/ru/npc=256627",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Старейшина Туманная Лапа"
+    },
+    "256629": {
+      "displayID": 6826,
+      "source": "https://www.wowhead.com/forever/ru/npc=256629",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Дала Яснозуб"
+    },
+    "256646": {
+      "displayID": 6830,
+      "source": "https://www.wowhead.com/forever/ru/npc=256646",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Оси Туманная Лапа"
+    },
+    "256650": {
+      "displayID": 6830,
+      "source": "https://www.wowhead.com/forever/ru/npc=256650",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Старейшина Хвоеуст"
+    },
+    "256660": {
+      "displayID": 6819,
+      "source": "https://www.wowhead.com/forever/ru/npc=256660",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тобон Сочекоготь"
+    },
+    "256831": {
+      "displayID": 148705,
+      "source": "https://www.wowhead.com/forever/ru/npc=256831",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Подмастерье Клара"
+    },
+    "256978": {
+      "displayID": 5851,
+      "source": "https://www.wowhead.com/forever/ru/npc=256978",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Бреруфа"
+    },
+    "257558": {
+      "displayID": 140257,
+      "source": "https://www.wowhead.com/forever/ru/npc=257558",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Демар Брант"
+    },
+    "257591": {
+      "displayID": 140263,
+      "source": "https://www.wowhead.com/forever/ru/npc=257591",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Эш Амберхолл"
+    },
+    "257753": {
+      "displayID": 140365,
+      "source": "https://www.wowhead.com/forever/ru/npc=257753",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Любопытная ворона"
+    },
+    "258317": {
+      "displayID": 140701,
+      "source": "https://www.wowhead.com/forever/ru/npc=258317",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Бенджи Вилер"
+    },
+    "258697": {
+      "displayID": 140912,
+      "source": "https://www.wowhead.com/forever/ru/npc=258697",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Фермер Элбрим"
+    },
+    "258935": {
+      "displayID": 141205,
+      "source": "https://www.wowhead.com/forever/ru/npc=258935",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кудряш"
+    },
+    "258963": {
+      "displayID": 141216,
+      "source": "https://www.wowhead.com/forever/ru/npc=258963",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Швыряш"
+    },
+    "259049": {
+      "displayID": 338,
+      "source": "https://www.wowhead.com/forever/ru/npc=259049",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Робби Холмсби"
+    },
+    "259050": {
+      "displayID": 141300,
+      "source": "https://www.wowhead.com/forever/ru/npc=259050",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Элинор Холмсби"
+    },
+    "259057": {
+      "displayID": 141307,
+      "source": "https://www.wowhead.com/forever/ru/npc=259057",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Данстон Виллис"
+    },
+    "259158": {
+      "displayID": 269,
+      "source": "https://www.wowhead.com/forever/ru/npc=259158",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Растреп"
+    },
+    "259253": {
+      "displayID": 139863,
+      "source": "https://www.wowhead.com/forever/ru/npc=259253",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId."
+    },
+    "259352": {
+      "displayID": 141460,
+      "source": "https://www.wowhead.com/forever/ru/npc=259352",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Дозорный Корнелий"
+    },
+    "259353": {
+      "displayID": 141461,
+      "source": "https://www.wowhead.com/forever/ru/npc=259353",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Седрик Далтон"
+    },
+    "259695": {
+      "displayID": 141717,
+      "source": "https://www.wowhead.com/forever/ru/npc=259695",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Реналард"
+    },
+    "259863": {
+      "displayID": 147115,
+      "source": "https://www.wowhead.com/forever/ru/npc=259863",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кассандра Вилер"
+    },
+    "259961": {
+      "displayID": 142110,
+      "source": "https://www.wowhead.com/forever/ru/npc=259961",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Управляющий пристанью Просвистун"
+    },
+    "260026": {
+      "displayID": 140474,
+      "source": "https://www.wowhead.com/forever/ru/npc=260026",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Разведчик Болайн"
+    },
+    "260070": {
+      "displayID": 142170,
+      "source": "https://www.wowhead.com/forever/ru/npc=260070",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Бертранд Сталелоб"
+    },
+    "260080": {
+      "displayID": 140909,
+      "source": "https://www.wowhead.com/forever/ru/npc=260080",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Эмбер Блейдвиспер"
+    },
+    "260146": {
+      "displayID": 142287,
+      "source": "https://www.wowhead.com/forever/ru/npc=260146",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Салли Маклири"
+    },
+    "260231": {
+      "displayID": 142264,
+      "source": "https://www.wowhead.com/forever/ru/npc=260231",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Арго Солесвист"
+    },
+    "260271": {
+      "displayID": 142287,
+      "source": "https://www.wowhead.com/forever/ru/npc=260271",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Салли Маклири"
+    },
+    "260383": {
+      "displayID": 142827,
+      "source": "https://www.wowhead.com/forever/ru/npc=260383",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сержант Улка"
+    },
+    "260386": {
+      "displayID": 142414,
+      "source": "https://www.wowhead.com/forever/ru/npc=260386",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Командир Фолкар"
+    },
+    "260540": {
+      "displayID": 148593,
+      "source": "https://www.wowhead.com/forever/ru/npc=260540",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Джаспер Переключ"
+    },
+    "260661": {
+      "displayID": 6830,
+      "source": "https://www.wowhead.com/forever/ru/npc=260661",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сума Мохогрив"
+    },
+    "260825": {
+      "displayID": 128127,
+      "source": "https://www.wowhead.com/forever/ru/npc=260825",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Феба Высокопарящая"
+    },
+    "262031": {
+      "displayID": 143042,
+      "source": "https://www.wowhead.com/forever/ru/npc=262031",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сестра Роуланд"
+    },
+    "262399": {
+      "displayID": 143169,
+      "source": "https://www.wowhead.com/forever/ru/npc=262399",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Гелинда Медносверк"
+    },
+    "263089": {
+      "displayID": 7371,
+      "source": "https://www.wowhead.com/forever/ru/npc=263089",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тесса Донбрайт"
+    },
+    "263120": {
+      "displayID": 148604,
+      "source": "https://www.wowhead.com/forever/ru/npc=263120",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Грей Донбрайт"
+    },
+    "263406": {
+      "displayID": 143706,
+      "source": "https://www.wowhead.com/forever/ru/npc=263406",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Элейна Шепот Луны"
+    },
+    "263445": {
+      "displayID": 143715,
+      "source": "https://www.wowhead.com/forever/ru/npc=263445",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Майена Паломница Земли"
+    },
+    "263613": {
+      "displayID": 143765,
+      "source": "https://www.wowhead.com/forever/ru/npc=263613",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Брат Лоули"
+    },
+    "263757": {
+      "displayID": 143840,
+      "source": "https://www.wowhead.com/forever/ru/npc=263757",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сквернопых"
+    },
+    "264072": {
+      "displayID": 143983,
+      "source": "https://www.wowhead.com/forever/ru/npc=264072",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Йорн Зловещий Тотем"
+    },
+    "264074": {
+      "displayID": 143984,
+      "source": "https://www.wowhead.com/forever/ru/npc=264074",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Мазу'кон"
+    },
+    "264078": {
+      "displayID": 143985,
+      "source": "https://www.wowhead.com/forever/ru/npc=264078",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Сутара Вольная Ловчая"
+    },
+    "264089": {
+      "displayID": 2722,
+      "source": "https://www.wowhead.com/forever/ru/npc=264089",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Элунет"
+    },
+    "264521": {
+      "displayID": 144201,
+      "source": "https://www.wowhead.com/forever/ru/npc=264521",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Дейтор Бреллан"
+    },
+    "264770": {
+      "displayID": 144257,
+      "source": "https://www.wowhead.com/forever/ru/npc=264770",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Каменщик Коннери"
+    },
+    "264795": {
+      "displayID": 2739,
+      "source": "https://www.wowhead.com/forever/ru/npc=264795",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Марн Вечный Рог"
+    },
+    "264845": {
+      "displayID": 144280,
+      "source": "https://www.wowhead.com/forever/ru/npc=264845",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Каменщик Коннери"
+    },
+    "265002": {
+      "displayID": 144348,
+      "source": "https://www.wowhead.com/forever/ru/npc=265002",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Призрачная слуга"
+    },
+    "265375": {
+      "displayID": 144574,
+      "source": "https://www.wowhead.com/forever/ru/npc=265375",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Ветеран Третьей войны"
+    },
+    "265586": {
+      "displayID": 2722,
+      "source": "https://www.wowhead.com/forever/ru/npc=265586",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тилаэна"
+    },
+    "265788": {
+      "displayID": 144639,
+      "source": "https://www.wowhead.com/forever/ru/npc=265788",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Кал'тинзан"
+    },
+    "265866": {
+      "displayID": 144661,
+      "source": "https://www.wowhead.com/forever/ru/npc=265866",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тригг Железнорук"
+    },
+    "266802": {
+      "displayID": 145407,
+      "source": "https://www.wowhead.com/forever/ru/npc=266802",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тарк Горакс"
+    },
+    "266803": {
+      "displayID": 144886,
+      "source": "https://www.wowhead.com/forever/ru/npc=266803",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Квинтий Вейнворт"
+    },
+    "266847": {
+      "displayID": 144897,
+      "source": "https://www.wowhead.com/forever/ru/npc=266847",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Анастасия Миллер"
+    },
+    "267097": {
+      "displayID": 144963,
+      "source": "https://www.wowhead.com/forever/ru/npc=267097",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Маэрион Телемахес"
+    },
+    "267109": {
+      "displayID": 15314,
+      "source": "https://www.wowhead.com/forever/ru/npc=267109",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Гальвинкуам Листволорд"
+    },
+    "267113": {
+      "displayID": 144961,
+      "source": "https://www.wowhead.com/forever/ru/npc=267113",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Костозис"
+    },
+    "267121": {
+      "displayID": 145016,
+      "source": "https://www.wowhead.com/forever/ru/npc=267121",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Ясиро"
+    },
+    "267158": {
+      "displayID": 142089,
+      "source": "https://www.wowhead.com/forever/ru/npc=267158",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Джереман"
+    },
+    "267525": {
+      "displayID": 10747,
+      "source": "https://www.wowhead.com/forever/ru/npc=267525",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Вижжик Пыльвижж"
+    },
+    "268168": {
+      "displayID": 1237,
+      "source": "https://www.wowhead.com/forever/ru/npc=268168",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Лисбаэль Высокопарящая"
+    },
+    "268925": {
+      "displayID": 15255,
+      "source": "https://www.wowhead.com/forever/ru/npc=268925",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Ночной эльф – курьер"
+    },
+    "269152": {
+      "displayID": 145815,
+      "source": "https://www.wowhead.com/forever/ru/npc=269152",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Тайлана Острое Копыто"
+    },
+    "270038": {
+      "displayID": 146312,
+      "source": "https://www.wowhead.com/forever/ru/npc=270038",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Колдер Грей"
+    },
+    "271167": {
+      "displayID": 146550,
+      "source": "https://www.wowhead.com/forever/ru/npc=271167",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Стражник Джеймсон"
+    },
+    "272633": {
+      "displayID": 147112,
+      "source": "https://www.wowhead.com/forever/ru/npc=272633",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Нуара Сотрясающее Копыто"
+    },
+    "276110": {
+      "displayID": 148481,
+      "source": "https://www.wowhead.com/forever/ru/npc=276110",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Скорбящий рыцарь"
+    },
+    "276170": {
+      "displayID": 148491,
+      "source": "https://www.wowhead.com/forever/ru/npc=276170",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Беланаа Вуаль Ветра"
+    },
+    "276171": {
+      "displayID": 148494,
+      "source": "https://www.wowhead.com/forever/ru/npc=276171",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Оура Ткачиха Бурь"
+    },
+    "277182": {
+      "displayID": 148823,
+      "source": "https://www.wowhead.com/forever/ru/npc=277182",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Анаб Пшеничная Грива"
+    },
+    "278305": {
+      "displayID": 146374,
+      "source": "https://www.wowhead.com/forever/ru/npc=278305",
+      "verifiedOn": "2026-11-30",
+      "evidence": "Exact localized Forever NPC canonical URL; matching View in 3D NPC/display attributes and linksButton.dataset.displayId. Russian name comes from the NPC heading without its title.",
+      "nameRu": "Велициан"
     }
   }
 }

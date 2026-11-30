@@ -48,7 +48,7 @@ function W.VersionChanges()
         changes[#changes + 1] = {addon=addon, installed=installed, audited=audited,
             outdated=olderVersion(installed, audited)}
     end
-    check(coreAddon, coreAddon == "WayfarerRU" and "1.2.1" or AUDITED_CORE_VERSION)
+    check(coreAddon, coreAddon == "WayfarerRU" and "1.3.0" or AUDITED_CORE_VERSION)
     local indexed, names, known = snapshot(), {}, {}
     for name, pack in pairs(indexed) do
         if type(pack.entries) == "table" and next(pack.entries) then known[name] = true end

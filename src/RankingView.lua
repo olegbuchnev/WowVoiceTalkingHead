@@ -2,8 +2,8 @@ local WV, Ranking, L = WowVoice, TalkingHeadRuVoiceRanking, WowVoiceLocale
 local panel
 local races = {
     ancient='Древень',banshee='Банши',bloodelf='Эльф крови',centaur='Кентавр',child='Ребёнок',
-    dragon='Дракон',dreadlord='Повелитель ужаса',dwarf='Дворф',elemental_water='Элементаль воды',elemental_fire='Элементаль огня',furbolg='Фурболг',
-    gnome='Гном',goblin='Гоблин',human='Человек',human_child='Человек (ребёнок)',imp='Бес',
+    dragon='Дракон',dreadlord='Повелитель ужаса',dryad='Дриада',dwarf='Дворф',elemental_water='Элементаль воды',elemental_fire='Элементаль огня',furbolg='Фурболг',
+    gnome='Гном',gnoll='Гнолл',goblin='Гоблин',harpy='Гарпия',human='Человек',human_child='Человек (ребёнок)',imp='Бес',
     nightelf='Ночной эльф',orc='Орк',orc_child='Орк (ребёнок)',quilboar='Свинобраз',scourge='Нежить',
     skyborne='Небеснорождённый',stone_construct='Каменное создание',succubus='Суккуб',tauren='Таурен',troll='Тролль',
 }

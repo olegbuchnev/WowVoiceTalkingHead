@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import {cameraProfile, readPortraitCamera, calibratedCamera} from './portrait-camera.mjs';
 import {adaptViewerLighting} from './viewer-lighting.mjs';
+import {adaptViewerEquipment} from './viewer-equipment.mjs';
 import {createDiagnosticsHandler} from './diagnostics.mjs';
 import {readPortraitPack} from './portrait-pack-store.mjs';
 import {createModelVersions,adaptViewerAssetURLs,modelHash,matchesETag,viewerPath,sendModelAsset} from './model-versions.mjs';
@@ -143,7 +144,7 @@ export function localApi(options = {}) {
   const diagnostics=createDiagnosticsHandler();
   const readAsset=async (url,timings)=>{
     const bytes=await modelAsset(url,timings);
-    return url===viewerPath ? adaptViewerAssetURLs(adaptViewerLighting(bytes)) : bytes;
+    return url===viewerPath ? adaptViewerAssetURLs(adaptViewerEquipment(adaptViewerLighting(bytes))) : bytes;
   };
   const versions=createModelVersions({readAsset,cacheRoot:()=>process.env.VOICE_VOTE_MODEL_CACHE || path.join(repo,'artifacts/voice-vote-model-cache')});
   let data,catalogueBody,catalogueETag;

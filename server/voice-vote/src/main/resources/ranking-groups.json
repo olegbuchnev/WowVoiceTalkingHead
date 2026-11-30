@@ -28,6 +28,10 @@
     "sex": "male"
   },
   {
+    "race": "dryad",
+    "sex": "female"
+  },
+  {
     "race": "dwarf",
     "sex": "female"
   },
@@ -48,6 +52,10 @@
     "sex": "male"
   },
   {
+    "race": "gnoll",
+    "sex": "male"
+  },
+  {
     "race": "gnome",
     "sex": "female"
   },
@@ -62,6 +70,10 @@
   {
     "race": "goblin",
     "sex": "male"
+  },
+  {
+    "race": "harpy",
+    "sex": "female"
   },
   {
     "race": "human",

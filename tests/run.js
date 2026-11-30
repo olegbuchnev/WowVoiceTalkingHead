@@ -31,6 +31,7 @@ for (const runner of [
   'validate-site.js',
   'validate-audio-assets.js',
   'validate-speakers.js',
+  'validate-wowhead-model-map.js',
   'validate-forever-pins-speakers.js',
   'validate-voice-group-portraits.js',
   'validate-wayfarer-speakers.js',

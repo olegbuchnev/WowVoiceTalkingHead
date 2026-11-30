@@ -46,6 +46,11 @@
       "name": "Вариматрас",
       "displayID": 11658
     },
+    "dryad/female": {
+      "npcID": 248367,
+      "name": "Гиацинт",
+      "displayID": 2722
+    },
     "dwarf/female": {
       "npcID": 8929,
       "name": "Принцесса Мойра Бронзобород",
@@ -71,6 +76,11 @@
       "name": "Огтинк",
       "displayID": 1012
     },
+    "gnoll/male": {
+      "npcID": 259158,
+      "name": "Растреп",
+      "displayID": 269
+    },
     "gnome/female": {
       "npcID": 5144,
       "name": "Бинк",
@@ -90,6 +100,11 @@
       "npcID": 3494,
       "name": "Оловень",
       "displayID": 7073
+    },
+    "harpy/female": {
+      "npcID": 260825,
+      "name": "Феба Высокопарящая",
+      "displayID": 128127
     },
     "human_child/female": {
       "npcID": 10926,

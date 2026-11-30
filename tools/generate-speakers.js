@@ -187,6 +187,7 @@ function merge({ classic, pins, cat, catAudio = {entries:{}}, wayfarer = {givers
     const model = raceClassifications.models[entry.modelFileID];
     if (!positive(Number(displayID)) || !positive(entry.modelFileID)
         || !/^[a-z][a-z0-9_]*$/.test(entry.race || '') || model?.race !== entry.race
+        || (entry.sex != null && !['male','female'].includes(entry.sex))
         || !model.file?.endsWith('.m2') || !model.source?.startsWith('https://'))
       throw Error('Invalid NPC race classification: '+displayID);
   }
@@ -195,6 +196,10 @@ function merge({ classic, pins, cat, catAudio = {entries:{}}, wayfarer = {givers
     if (classification) {
       npc.race = classification.race;
       (origins.npcs[id] ||= {}).race = 'verified-appearance';
+      if (classification.sex) {
+        npc.sex = classification.sex;
+        origins.npcs[id].sex = 'verified-appearance';
+      }
     }
     if (npc.ageGroup === 'child' && POLICY.childCategories[npc.race]) {
       npc.race = POLICY.childCategories[npc.race];
@@ -232,10 +237,13 @@ function merge({ classic, pins, cat, catAudio = {entries:{}}, wayfarer = {givers
   // Deliberate per-NPC grouping decisions survive upstream labels and model changes.
   // Keep the original source snapshots intact; record the override's provenance.
   for (const [id,entry] of Object.entries(speakerOverrides.npcs || {})) {
-    if (!positive(Number(id)) || !npcs[id] || !/^[a-z][a-z0-9_]*$/.test(entry.race || '')
-        || !['male','female'].includes(entry.sex) || !entry.reason?.trim())
+    if (!positive(Number(id)) || !npcs[id] || (entry.race !== null && !/^[a-z][a-z0-9_]*$/.test(entry.race || ''))
+        || (entry.sex !== null && !['male','female'].includes(entry.sex)) || !entry.reason?.trim())
       throw Error('Invalid NPC category override: '+id);
-    Object.assign(npcs[id],{race:entry.race,sex:entry.sex});
+    for (const field of ['race','sex']) {
+      if (entry[field] === null) delete npcs[id][field];
+      else npcs[id][field] = entry[field];
+    }
     Object.assign(origins.npcs[id] ||= {},{race:'manual-npc-category',sex:'manual-npc-category'});
   }
   return {database:{schemaVersion:1, givers, finishers, npcs}, origins, conflicts, exclusions, appearanceConflicts};

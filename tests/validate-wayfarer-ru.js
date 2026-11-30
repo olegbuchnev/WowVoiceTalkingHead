@@ -5,7 +5,7 @@ function run(s){if(lauxlib.luaL_dostring(L,to_luastring(s))!==lua.LUA_OK)throw E
 try{
 run(`WowVoice={}; TalkingHeadRuDB={enabled=true};
 local loaded={WayfarerRU=true,Wayfarer=true,Wayfarer_Voices_Alliance=true}
-C_AddOns={IsAddOnLoaded=function(n)return loaded[n] end,GetAddOnMetadata=function(n)if n=='WayfarerRU' then return '1.2.1' elseif n=='Wayfarer_Voices_Alliance' then return '3.3.0' end end}
+C_AddOns={IsAddOnLoaded=function(n)return loaded[n] end,GetAddOnMetadata=function(n)if n=='WayfarerRU' then return '1.3.0' elseif n=='Wayfarer_Voices_Alliance' then return '3.3.0' end end}
 function unrelatedPrint() error('unrelated addon called') end
 Wayfarer={Util={Print=unrelatedPrint},db={zoneMode='always',questButtons=true}}
 function ruPrint() end

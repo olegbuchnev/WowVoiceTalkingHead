@@ -18,9 +18,12 @@ COPY web/voice-vote/tests/community-results-browser.mjs web/voice-vote/tests/com
 COPY web/voice-vote/tests/catalogue-cache-browser.mjs tests/
 COPY web/voice-vote/tests/model-cache-browser.mjs web/voice-vote/tests/model-versions.test.mjs tests/
 COPY web/voice-vote/model-versions.mjs ./
+COPY web/voice-vote/viewer-equipment.mjs ./
+COPY web/voice-vote/tests/viewer-equipment.test.mjs tests/
 COPY web/voice-vote/portrait-pack.mjs web/voice-vote/portrait-pack-store.mjs ./
 RUN node --test tests/audio-preload.test.mjs tests/portrait-pack.test.mjs tests/model-versions.test.mjs && npm run test:layout && npm run test:ranking && npm run test:community && npm run test:audio && node tests/catalogue-cache-browser.mjs && node tests/model-cache-browser.mjs
 RUN npm run test:portraits
+RUN node --test tests/viewer-equipment.test.mjs
 RUN npm run build -- --config docker/vite.config.mjs
 
 FROM node:24-alpine AS runtime
@@ -32,6 +35,7 @@ COPY tools/import-forever-audio.js tools/import-forever-audio.js
 COPY src/CameraModels.lua src/CameraProfiles.lua src/
 COPY web/voice-vote/server.mjs web/voice-vote/portrait-camera.mjs web/voice-vote/viewer-lighting.mjs web/voice-vote/native-camera-samples.json web/voice-vote/portable-data.mjs web/voice-vote/serve.mjs web/voice-vote/
 COPY web/voice-vote/diagnostics.mjs web/voice-vote/diagnostics.mjs
+COPY web/voice-vote/viewer-equipment.mjs web/voice-vote/viewer-equipment.mjs
 COPY web/voice-vote/portrait-pack-store.mjs web/voice-vote/portrait-pack-store.mjs
 COPY web/voice-vote/model-versions.mjs web/voice-vote/model-versions.mjs
 COPY web/voice-vote/docker/nginx.conf web/voice-vote/docker/nginx.conf
