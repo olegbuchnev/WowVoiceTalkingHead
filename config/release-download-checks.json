@@ -78,6 +78,12 @@
       "release": "v1.4.8-forever",
       "asset": "TalkingHeadRu-1.4.8-forever.zip",
       "count": 1
+    },
+    {
+      "assetId": 811551953,
+      "release": "v1.4.10-forever",
+      "asset": "TalkingHeadRu-1.4.10-forever.zip",
+      "count": 1
     }
   ]
 }
