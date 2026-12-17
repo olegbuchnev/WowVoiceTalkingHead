@@ -800,6 +800,7 @@ local function updatePortraitCamera(model)
 end
 
 local function startTalkingAnimation(model)
+    if model.talkSettled then return end
     if model.SetPaused then model:SetPaused(false) end
     model.talkAnimation = model:HasAnimation(60) and 60 or 0
     model:SetAnimation(model.talkAnimation)
@@ -809,7 +810,7 @@ end
 local function updateTalkingAnimation()
     if not (head and active) or active.closing or scalePreview then return end
     local model = head.Model
-    if not model.portraitReady then return end
+    if not model.portraitReady or model.talkSettled then return end
     -- Native model loading can overwrite SetAnimation from OnModelLoaded.
     -- Reapply once outside the callback, including for a restored playlist.
     if model.animationPending then
@@ -1117,6 +1118,8 @@ local function createHead()
     model:SetScript("OnModelLoaded", finishTalkingModel)
     model:SetScript("OnAnimFinished", function(self)
         if not scalePreview and active and not active.closing and self.talkAnimation then
+            -- Keep talking until audio completion starts the closing fade.
+            -- Restart outside the native callback, including the final seconds.
             self.animationPending = true
         end
     end)
@@ -1233,6 +1236,7 @@ function WV:RefreshTalkingHeadModel()
     local model, speaker = head.Model, active.context.speaker
     disablePortraitBlend(model)
     model.talkAnimation = nil
+    model.talkSettled = nil
     model.animationPending, model.animationNextCheck = nil, nil
     model.portraitReady = false
     model:ClearModel()
@@ -1288,7 +1292,7 @@ function WV:StartTalkingHead(context, endsAt, duration, startedAt, preview)
 end
 
 -- Audio has already stopped and Dialog has been restored by Core. Leave only
--- the visual tail alive; it cannot keep talking or restart audio/model requests.
+-- the visual tail alive; it cannot restart talk cycles or audio/model requests.
 function WV:FinishTalkingHead(forceFade)
     traceScaleEvent("finished")
     if not (active and head and head:IsShown()) or (active.preview and not active.autoPreview) then
@@ -1296,11 +1300,18 @@ function WV:FinishTalkingHead(forceFade)
         return
     end
     if active.closing and not forceFade then return end
+    local wasClosing = active.closing
     updatePlaybackText()
     active.closing = true
     head.Model.talkAnimation = nil
     head.Model.animationPending = nil
-    if head.Model.portraitReady then head.Model:SetAnimation(0) end
+    head.Model.talkSettled = true
+    if not wasClosing and head.Model.portraitReady then
+        -- Audio completion starts both the idle transition and the window fade.
+        -- Enable native blending only here; new models/previews reset it.
+        if head.Model.SetDoBlend then head.Model:SetDoBlend(true) end
+        head.Model:SetAnimation(0)
+    end
     local gap = not forceFade and self.questQueue and self.questQueue.enabled and self.questQueue.gap
     if gap and not gap.fadeDuration then transition = nil
     else transition = { startedAt = GetTime(), duration = gap and gap.fadeDuration or 1 } end
@@ -1320,6 +1331,7 @@ function WV:StopTalkingHead()
         head.EditBorder:Hide()
         head:EnableMouse(false)
         head.Model.talkAnimation = nil
+        head.Model.talkSettled = nil
         head.Model.animationPending, head.Model.animationNextCheck = nil, nil
         head.Model.portraitReady = false
         head.Model:ClearModel()

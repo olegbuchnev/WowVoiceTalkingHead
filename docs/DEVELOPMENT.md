@@ -117,7 +117,10 @@ The head reapplies its animation once from the next update after model-load/show
 callbacks, so native load finalization cannot leave restored playback in its
 idle pose. An initial missing talk sequence is checked again every 0.5 seconds;
 an already running talk sequence is not restarted by this check. Animation-end
-callbacks also schedule their restart outside the native event. Scale previews
+callbacks also schedule their restart outside the native event. Gestures keep
+looping until audio completion starts the closing fade; there is no early
+settling window. Audio completion requests Stand once with native blending enabled,
+and load recovery cannot restart talking after completion. Scale previews
 retain their deliberate pause, while stop/fade cancels pending animation starts.
 `/thead diag` includes selected animation, talk availability, pause and pending
 restart state. Reload regressions simulate native post-callback resets and late
@@ -713,7 +716,13 @@ wrap and move the quest text down to prevent overlap.
 
 The panel appears immediately, with no fades during playback or line changes.
 When audio ends, Dialog is restored immediately and the entire panel, including
-the idle model, fades out together over one second. Model geometry opacity is
+the model, fades out together over one second. Completion enables `SetDoBlend(true)`
+and requests Stand animation 0 once, so the idle transition starts with the fade.
+New playback and model/camera setup disable blending again. Native transition
+smoothness still needs visual verification in the Forever client; this is not
+a custom skeletal crossfade with a configurable duration. See the
+[Retail comparison and client experiment](internal/talk-idle-transition-investigation.md).
+Model geometry opacity is
 set explicitly with `SetModelAlpha`; its ancestor frames remain opaque so the
 model does not outlast the background or receive a doubled fade.
 The entire panel uses an independent root frame: hiding or fading `UIParent`

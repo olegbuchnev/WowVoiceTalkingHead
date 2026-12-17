@@ -36,7 +36,7 @@ portraitEvent('QUEST_TURNED_IN',179)
 portraitEvent('QUEST_REMOVED',179)
 assert(not questCache()[179] and head.visible and #stops==stopsBefore)
 tick(now+WowVoiceDur['179c']+TalkingHeadRuDB.tail+0.01)
-assert(head.visible and head.Model.animation==0)
+assert(head.visible and head.Model.animation==0 and head.Model.doBlend and head.Model.talkSettled)
 now=now+1
 head.scripts.OnUpdate()
 assert(not head.visible)

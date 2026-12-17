@@ -33,17 +33,62 @@ do
         advance(t+elapsed); opacity(h,1)
     end
 
-    -- Audio stops/restores Dialog first; the model idles while fading for 1s.
+    -- Audio stops/restores Dialog first; blended idle starts with the fade.
     local sound=plays[#plays].handle
     advance(t+WowVoiceDur['179a']+TalkingHeadRuDB.tail+0.01)
     local ended=now
-    assert(h.visible and h.Model.displayID>0 and h.Model.animation==0 and not h.Model.talkAnimation)
+    assert(h.visible and h.Model.displayID>0 and h.Model.animation==0 and h.Model.doBlend and not h.Model.talkAnimation)
     assert(stops[#stops]==sound)
     restored('1','0.37')
     advance(ended+0.5); opacity(h,0.5)
     advance(ended+0.999); assert(h.visible); opacity(h,0.001)
     advance(ended+1); assert(not h.visible and h.Model.displayID==0)
     near(h.Model.modelAlpha,0)
+end
+
+-- Gestures keep looping until audio ends, then request blended idle exactly once.
+do
+    local h,t=start()
+    local model=h.Model
+    local setAnimation, calls=model.SetAnimation,0
+    local sound=plays[#plays].handle
+    model.SetAnimation=function(self,id)
+        calls=calls+1
+        if id==0 then
+            assert(stops[#stops]==sound, 'idle must wait for audio completion')
+            assert(self.doBlend, 'native blending must be enabled before idle')
+        end
+        return setAnimation(self,id)
+    end
+    advance(t+WowVoiceDur['179a']-1.6)
+    calls=0 -- Initial native-load recovery is independent of gesture looping.
+    for i, remaining in ipairs({1.6,1.4,0.05}) do
+        advance(t+WowVoiceDur['179a']-remaining)
+        model.scripts.OnAnimFinished(model)
+        h.scripts.OnUpdate()
+        assert(calls==i and not model.talkSettled, 'gestures must loop until audio ends')
+        assert(model.animation==60 and not model.doBlend)
+        opacity(h,1)
+    end
+    model:CompleteLoad(model.displayID)
+    h.scripts.OnUpdate()
+    assert(calls>3, 'native-load recovery must remain active until audio ends')
+    local beforeFinish=calls
+    model.scripts.OnAnimFinished(model) -- A pending restart must be cancelled on completion.
+    advance(t+WowVoiceDur['179a']+TalkingHeadRuDB.tail+0.01)
+    assert(model.talkSettled and not model.animationPending)
+    assert(calls==beforeFinish+1 and model.animation==0 and model.doBlend)
+    opacity(h,1)
+    model.scripts.OnAnimFinished(model)
+    model:CompleteLoad(model.displayID)
+    h.scripts.OnUpdate()
+    WV:FinishTalkingHead(true)
+    assert(calls==beforeFinish+1, 'late callbacks and forced fade must not restart idle or talk')
+    advance(now+0.5); opacity(h,0.5)
+    assert(WV:ReplayQuest(861))
+    assert(calls>beforeFinish+1 and not model.talkSettled and model.animation==60 and not model.doBlend)
+    model.SetAnimation=setAnimation
+    WV:Silence()
 end
 
 -- Dismissal is immediate even after the audio has ended; it cancels the tail.
@@ -92,7 +137,7 @@ h.Model:CompleteLoad(10658)
 assert(not h.Icon.visible and h.Model.alpha==1); opacity(h,1)
 advance(t+WowVoiceDur['179a']+TalkingHeadRuDB.tail+0.01)
 h.Model:CompleteLoad(10658)
-assert(h.Model.animation==0 and not h.Model.talkAnimation)
+assert(h.Model.animation==0 and h.Model.doBlend and not h.Model.talkAnimation)
 advance(now+0.5); opacity(h,0.5)
 WV:Silence(); assert(not h.visible)
 h.Model:CompleteLoad(10658); assert(not h.visible)

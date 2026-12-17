@@ -74,7 +74,7 @@
 
 ### CatQuest
 
-Альтернативная озвучка классических заданий и дополнительные квесты Forever — 5 065 основных описаний (Voices 2.1.0).
+Альтернативная озвучка классических заданий и дополнительные квесты Forever — 5 235 основных описаний (Voices 2.2.0).
 
 **Что установить:** [CatQuest](https://www.curseforge.com/wow/addons/catquest/files/all?page=1&pageSize=20&gameVersionTypeId=88568&showAlphaFiles=hide)
 и [CatQuest Voices](https://www.curseforge.com/wow/addons/catquest-voices/files/all?page=1&pageSize=20&gameVersionTypeId=88568&showAlphaFiles=hide).
@@ -169,6 +169,15 @@ TalkingHead показывает ссылки на авторов загруже
 Поддержать авторов и связаться с ними можно по ссылкам выше.
 
 ## Что нового
+
+<details name="releases">
+<summary><strong>Версия 1.4.11-forever</strong> · <time datetime="2026-12-17">17 декабря 2026</time></summary>
+
+- Исправлено завершение анимации 3D-портрета: персонаж продолжает говорить до конца звука, после чего окно затухает без резкого переключения позы.
+- Обновлены данные для CatQuest 2.0.8 и CatQuest_Voices 2.2.0: тексты заданий, сведения о NPC, индексы озвучки и длительности записей.
+- Обновлён встроенный рейтинг озвучки по последним голосам сообщества.
+
+</details>
 
 <details name="releases">
 <summary><strong>Версия 1.4.10-forever</strong> · <time datetime="2026-11-30">30 ноября 2026</time></summary>

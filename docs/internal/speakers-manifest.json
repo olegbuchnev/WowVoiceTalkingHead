@@ -63,8 +63,8 @@
       "policyCommit": "d0b0e89ac228e380e139f1c524408507e6d4fe1b"
     },
     "catquest": {
-      "version": "2.0.4",
-      "voicesVersion": "2.1.0"
+      "version": "2.0.8",
+      "voicesVersion": "2.2.0"
     },
     "wayfarer": {
       "packs": {
@@ -94,17 +94,17 @@
   "inputHashes": {
     "classic": "f13f9d3b8ee7ba01de59ed02ef8a5b729ec532805e65e4b0ac23d7f67dd0e1e2",
     "pins": "76216b00aac6fd32e1f9b135297e9113235f812360dfcbcb71182cc7c4d896e2",
-    "cat": "70f6367d6aca258c2f30970d54bf7fc00253c6b5bf56eaece7ab20691901ae72",
+    "cat": "0620be94a1c1f0fda66881f030939cd259af8daf7c35f0bcdc1f448313c01124",
     "wayfarer": "f83df3e90d40b6fc94ac984740d89eaf9a445f2c74d6bc72612de9470f6451cb",
     "supplements": "3eab5cb0e1cd2ad0b6b42a8033b8f43cd42d2ea73fbafdc2a27acba05a297aa7",
     "raceClassifications": "dd4c355779123a1c234dcc39e3bab40ed3b279421aa171d11b6eafce2bde3341",
     "speakerOverrides": "50620e27e229fe3eebc1102f1b431b56eb3e4599a7bf22e3f15cf5495abde188",
-    "catAudio": "d6371eff6ba34b86502d4d7cf655b8d871cd58a886b1e0efd4b1bb40c570cf6c"
+    "catAudio": "3635c0f5a7726cd3bdcaeda5493682be9596a98e2edef878b5f6b8459216df13"
   },
   "counts": {
-    "givers": 5948,
-    "finishers": 5986,
-    "npcs": 3047
+    "givers": 5971,
+    "finishers": 6017,
+    "npcs": 3056
   },
   "origins": {
     "givers": {
@@ -935,7 +935,7 @@
       "886": "catquest",
       "887": "catquest",
       "888": "catquest",
-      "889": "pins",
+      "889": "catquest",
       "890": "catquest",
       "891": "catquest",
       "892": "catquest",
@@ -2138,7 +2138,7 @@
       "4141": "catquest",
       "4142": "catquest",
       "4143": "catquest",
-      "4144": "pins",
+      "4144": "catquest",
       "4145": "catquest",
       "4146": "catquest",
       "4147": "catquest",
@@ -2179,7 +2179,7 @@
       "4292": "catquest",
       "4293": "catquest",
       "4294": "catquest",
-      "4295": "pins",
+      "4295": "catquest",
       "4296": "catquest",
       "4297": "catquest",
       "4298": "catquest",
@@ -2808,7 +2808,7 @@
       "6543": "catquest",
       "6544": "catquest",
       "6545": "pins",
-      "6546": "pins",
+      "6546": "catquest",
       "6547": "pins",
       "6548": "catquest",
       "6561": "catquest",
@@ -2938,12 +2938,12 @@
       "7162": "catquest",
       "7163": "pins",
       "7164": "pins",
-      "7165": "pins",
+      "7165": "catquest",
       "7166": "pins",
       "7167": "pins",
       "7168": "pins",
       "7169": "pins",
-      "7170": "pins",
+      "7170": "catquest",
       "7171": "pins",
       "7172": "pins",
       "7181": "catquest",
@@ -2958,7 +2958,7 @@
       "7301": "catquest",
       "7302": "catquest",
       "7321": "catquest",
-      "7341": "pins",
+      "7341": "catquest",
       "7342": "pins",
       "7361": "wayfarer",
       "7362": "wayfarer",
@@ -2970,7 +2970,7 @@
       "7368": "catquest",
       "7383": "catquest",
       "7385": "pins",
-      "7386": "pins",
+      "7386": "catquest",
       "7401": "wayfarer",
       "7402": "wayfarer",
       "7429": "pins",
@@ -3307,7 +3307,7 @@
       "8149": "catquest",
       "8150": "catquest",
       "8151": "pins",
-      "8152": "wayfarer",
+      "8152": "catquest",
       "8153": "catquest",
       "8154": "catquest",
       "8155": "catquest",
@@ -3342,7 +3342,7 @@
       "8222": "catquest",
       "8223": "catquest",
       "8224": "catquest",
-      "8225": "pins",
+      "8225": "catquest",
       "8227": "catquest",
       "8228": "catquest",
       "8229": "catquest",
@@ -3415,7 +3415,7 @@
       "8313": "catquest",
       "8314": "catquest",
       "8315": "catquest",
-      "8316": "pins",
+      "8316": "catquest",
       "8317": "catquest",
       "8318": "catquest",
       "8319": "pins",
@@ -3457,18 +3457,18 @@
       "8373": "catquest",
       "8374": "catquest",
       "8375": "catquest",
-      "8376": "pins",
+      "8376": "catquest",
       "8377": "pins",
       "8378": "pins",
       "8379": "pins",
       "8380": "pins",
-      "8381": "pins",
+      "8381": "catquest",
       "8382": "pins",
       "8383": "pins",
       "8384": "catquest",
       "8385": "pins",
       "8386": "catquest",
-      "8387": "pins",
+      "8387": "catquest",
       "8388": "pins",
       "8389": "pins",
       "8390": "catquest",
@@ -3479,7 +3479,7 @@
       "8395": "catquest",
       "8396": "catquest",
       "8397": "catquest",
-      "8398": "pins",
+      "8398": "catquest",
       "8399": "catquest",
       "8400": "catquest",
       "8401": "catquest",
@@ -3487,9 +3487,9 @@
       "8403": "catquest",
       "8404": "catquest",
       "8405": "catquest",
-      "8406": "pins",
+      "8406": "catquest",
       "8407": "pins",
-      "8408": "pins",
+      "8408": "catquest",
       "8409": "catquest",
       "8410": "pins",
       "8411": "catquest",
@@ -3522,9 +3522,9 @@
       "8438": "catquest",
       "8439": "catquest",
       "8440": "catquest",
-      "8441": "pins",
+      "8441": "catquest",
       "8442": "catquest",
-      "8443": "pins",
+      "8443": "catquest",
       "8446": "catquest",
       "8447": "catquest",
       "8460": "catquest",
@@ -4327,9 +4327,9 @@
       "79677": "catquest",
       "79678": "catquest",
       "79731": "catquest",
-      "79939": "wayfarer",
+      "79939": "catquest",
       "79940": "catquest",
-      "79945": "wayfarer",
+      "79945": "catquest",
       "79946": "catquest",
       "79947": "pins",
       "79948": "pins",
@@ -4349,7 +4349,7 @@
       "80411": "catquest",
       "80453": "catquest",
       "80454": "catquest",
-      "80455": "wayfarer",
+      "80455": "catquest",
       "80526": "catquest",
       "81570": "catquest",
       "81730": "catquest",
@@ -4373,11 +4373,12 @@
       "81762": "catquest",
       "81764": "catquest",
       "81765": "catquest",
+      "81766": "catquest",
       "81786": "pins",
       "81787": "pins",
       "81788": "pins",
       "81789": "pins",
-      "81790": "wayfarer",
+      "81790": "catquest",
       "81817": "pins",
       "81820": "pins",
       "81826": "pins",
@@ -4410,10 +4411,10 @@
       "81872": "pins",
       "81873": "pins",
       "81874": "pins",
-      "81885": "wayfarer",
-      "81900": "wayfarer",
+      "81885": "catquest",
+      "81900": "catquest",
       "81917": "catquest",
-      "81919": "wayfarer",
+      "81919": "catquest",
       "81924": "catquest",
       "81944": "wayfarer",
       "81947": "pins",
@@ -4424,82 +4425,88 @@
       "81954": "pins",
       "81955": "pins",
       "81956": "pins",
-      "82062": "wayfarer",
+      "82062": "catquest",
       "82068": "pins",
       "82084": "pins",
-      "82135": "pins",
+      "82135": "catquest",
       "82208": "pins",
       "82656": "wayfarer",
       "82657": "wayfarer",
       "82662": "pins",
       "83934": "catquest",
       "84124": "wayfarer",
-      "84135": "wayfarer",
-      "84137": "wayfarer",
+      "84135": "catquest",
+      "84137": "catquest",
       "84138": "catquest",
       "84146": "catquest",
       "84147": "catquest",
       "84148": "catquest",
       "84149": "catquest",
       "84150": "catquest",
-      "84151": "wayfarer",
-      "84152": "wayfarer",
-      "84153": "wayfarer",
+      "84151": "catquest",
+      "84152": "catquest",
+      "84153": "catquest",
       "84154": "catquest",
-      "84155": "wayfarer",
-      "84156": "wayfarer",
-      "84157": "wayfarer",
-      "84158": "wayfarer",
+      "84155": "catquest",
+      "84156": "catquest",
+      "84157": "catquest",
+      "84158": "catquest",
       "84159": "catquest",
       "84160": "catquest",
       "84161": "catquest",
-      "84162": "wayfarer",
-      "84163": "wayfarer",
-      "84164": "wayfarer",
-      "84165": "wayfarer",
-      "84166": "wayfarer",
-      "84167": "wayfarer",
-      "84168": "wayfarer",
-      "84169": "wayfarer",
-      "84170": "wayfarer",
-      "84171": "wayfarer",
-      "84172": "wayfarer",
-      "84173": "wayfarer",
-      "84174": "wayfarer",
-      "84175": "wayfarer",
-      "84176": "wayfarer",
-      "84177": "wayfarer",
-      "84178": "wayfarer",
-      "84179": "wayfarer",
-      "84180": "wayfarer",
-      "84181": "wayfarer",
-      "84182": "wayfarer",
-      "84183": "pins",
-      "84184": "wayfarer",
+      "84162": "catquest",
+      "84163": "catquest",
+      "84164": "catquest",
+      "84165": "catquest",
+      "84166": "catquest",
+      "84167": "catquest",
+      "84168": "catquest",
+      "84169": "catquest",
+      "84170": "catquest",
+      "84171": "catquest",
+      "84172": "catquest",
+      "84173": "catquest",
+      "84174": "catquest",
+      "84175": "catquest",
+      "84176": "catquest",
+      "84177": "catquest",
+      "84178": "catquest",
+      "84179": "catquest",
+      "84180": "catquest",
+      "84181": "catquest",
+      "84182": "catquest",
+      "84183": "catquest",
+      "84184": "catquest",
       "84186": "wayfarer",
-      "84187": "wayfarer",
-      "84188": "wayfarer",
-      "84189": "wayfarer",
-      "84190": "pins",
-      "84191": "wayfarer",
-      "84192": "wayfarer",
+      "84187": "catquest",
+      "84188": "catquest",
+      "84189": "catquest",
+      "84190": "catquest",
+      "84191": "catquest",
+      "84192": "catquest",
       "84193": "pins",
-      "84194": "wayfarer",
-      "84195": "pins",
-      "84196": "pins",
+      "84194": "catquest",
+      "84195": "catquest",
+      "84196": "catquest",
+      "84197": "catquest",
+      "84198": "catquest",
+      "84199": "catquest",
       "84200": "wayfarer",
       "84202": "pins",
-      "84203": "wayfarer",
-      "84208": "pins",
-      "84210": "pins",
+      "84203": "catquest",
+      "84205": "catquest",
+      "84206": "catquest",
+      "84207": "catquest",
+      "84208": "catquest",
+      "84210": "catquest",
       "84211": "catquest",
       "84212": "catquest",
-      "84213": "wayfarer",
+      "84213": "catquest",
       "84318": "catquest",
       "84319": "catquest",
       "84330": "catquest",
       "84332": "wayfarer",
-      "84377": "wayfarer",
+      "84377": "catquest",
       "84394": "pins",
       "84395": "pins",
       "84396": "pins",
@@ -4509,7 +4516,7 @@
       "84400": "pins",
       "84401": "pins",
       "84402": "pins",
-      "84414": "pins",
+      "84414": "catquest",
       "85712": "pins",
       "85713": "pins",
       "86574": "catquest",
@@ -4544,7 +4551,7 @@
       "86814": "catquest",
       "86925": "catquest",
       "86926": "catquest",
-      "86927": "wayfarer",
+      "86927": "catquest",
       "87288": "catquest",
       "87295": "wayfarer",
       "87318": "catquest",
@@ -4577,7 +4584,7 @@
       "90647": "catquest",
       "90702": "catquest",
       "90750": "catquest",
-      "90789": "wayfarer",
+      "90789": "catquest",
       "90813": "catquest",
       "90854": "catquest",
       "90865": "catquest",
@@ -4596,7 +4603,7 @@
       "91538": "catquest",
       "91547": "catquest",
       "91548": "catquest",
-      "91564": "wayfarer",
+      "91564": "catquest",
       "91568": "catquest",
       "91569": "catquest",
       "91607": "catquest",
@@ -5409,7 +5416,7 @@
       "95748": "catquest",
       "95753": "catquest",
       "95766": "catquest",
-      "95769": "wayfarer",
+      "95769": "catquest",
       "95770": "catquest",
       "95771": "catquest",
       "95772": "catquest",
@@ -5421,7 +5428,7 @@
       "95787": "catquest",
       "95788": "catquest",
       "95789": "catquest",
-      "95790": "wayfarer",
+      "95790": "catquest",
       "95791": "catquest",
       "95792": "catquest",
       "95793": "catquest",
@@ -5489,7 +5496,7 @@
       "96063": "catquest",
       "96067": "catquest",
       "96075": "catquest",
-      "96076": "wayfarer",
+      "96076": "catquest",
       "96077": "catquest",
       "96078": "catquest",
       "96081": "catquest",
@@ -5497,7 +5504,7 @@
       "96083": "catquest",
       "96084": "catquest",
       "96085": "catquest",
-      "96088": "wayfarer",
+      "96088": "catquest",
       "96101": "catquest",
       "96102": "catquest",
       "96103": "catquest",
@@ -5565,6 +5572,7 @@
       "96558": "catquest",
       "96559": "catquest",
       "96561": "catquest",
+      "96601": "catquest",
       "96602": "pins",
       "96603": "catquest",
       "96604": "catquest",
@@ -5629,9 +5637,11 @@
       "96898": "catquest",
       "96899": "catquest",
       "96912": "catquest",
-      "96913": "wayfarer",
-      "96914": "wayfarer",
-      "96915": "pins",
+      "96913": "catquest",
+      "96914": "catquest",
+      "96915": "catquest",
+      "96916": "catquest",
+      "96917": "catquest",
       "96930": "catquest",
       "96931": "catquest",
       "96939": "catquest",
@@ -5645,7 +5655,7 @@
       "96983": "catquest",
       "96984": "catquest",
       "96986": "catquest",
-      "96987": "catquest",
+      "96987": "pins",
       "96988": "catquest",
       "96989": "catquest",
       "96991": "catquest",
@@ -5678,8 +5688,8 @@
       "97074": "catquest",
       "97119": "catquest",
       "97130": "catquest",
-      "97168": "wayfarer",
-      "97169": "wayfarer",
+      "97168": "catquest",
+      "97169": "catquest",
       "97170": "catquest",
       "97171": "catquest",
       "97173": "wayfarer",
@@ -5691,7 +5701,7 @@
       "97179": "catquest",
       "97180": "catquest",
       "97182": "catquest",
-      "97183": "wayfarer",
+      "97183": "catquest",
       "97184": "catquest",
       "97185": "catquest",
       "97186": "catquest",
@@ -5709,6 +5719,7 @@
       "97223": "catquest",
       "97225": "catquest",
       "97234": "catquest",
+      "97235": "catquest",
       "97236": "catquest",
       "97237": "catquest",
       "97242": "catquest",
@@ -5723,6 +5734,7 @@
       "97263": "catquest",
       "97264": "catquest",
       "97265": "catquest",
+      "97267": "catquest",
       "97270": "catquest",
       "97275": "catquest",
       "97277": "catquest",
@@ -5750,11 +5762,14 @@
       "97404": "catquest",
       "97405": "catquest",
       "97411": "catquest",
-      "97412": "wayfarer",
+      "97412": "catquest",
+      "97413": "catquest",
       "97420": "catquest",
       "97446": "catquest",
-      "97447": "wayfarer",
-      "97448": "wayfarer",
+      "97447": "catquest",
+      "97448": "catquest",
+      "97449": "catquest",
+      "97450": "catquest",
       "97453": "catquest",
       "97485": "catquest",
       "97490": "catquest",
@@ -5955,6 +5970,7 @@
       "98576": "catquest",
       "98581": "catquest",
       "98601": "catquest",
+      "98685": "catquest",
       "98731": "catquest",
       "98738": "catquest",
       "98739": "catquest",
@@ -5984,6 +6000,7 @@
       "98907": "catquest",
       "98908": "catquest",
       "98911": "pins",
+      "98919": "catquest",
       "99046": "catquest",
       "99047": "catquest",
       "99048": "catquest",
@@ -6029,33 +6046,39 @@
       "99198": "catquest",
       "99199": "pins",
       "99200": "pins",
-      "99201": "wayfarer",
-      "99202": "wayfarer",
-      "99203": "wayfarer",
-      "99204": "wayfarer",
-      "99205": "wayfarer",
-      "99206": "wayfarer",
-      "99207": "wayfarer",
-      "99208": "wayfarer",
-      "99209": "wayfarer",
-      "99210": "wayfarer",
-      "99211": "wayfarer",
+      "99201": "catquest",
+      "99202": "catquest",
+      "99203": "catquest",
+      "99204": "catquest",
+      "99205": "catquest",
+      "99206": "catquest",
+      "99207": "catquest",
+      "99208": "catquest",
+      "99209": "catquest",
+      "99210": "catquest",
+      "99211": "catquest",
       "99212": "wayfarer",
-      "99213": "wayfarer",
-      "99214": "wayfarer",
-      "99215": "wayfarer",
-      "99216": "wayfarer",
+      "99213": "catquest",
+      "99214": "catquest",
+      "99215": "catquest",
+      "99216": "catquest",
       "99217": "wayfarer",
-      "99218": "wayfarer",
-      "99233": "wayfarer",
+      "99218": "catquest",
+      "99233": "catquest",
+      "99234": "catquest",
       "99257": "catquest",
       "99258": "catquest",
       "99260": "catquest",
       "99267": "catquest",
       "99326": "wayfarer",
+      "99367": "catquest",
       "99411": "catquest",
       "99435": "wayfarer",
-      "99670": "catquest"
+      "99670": "catquest",
+      "100360": "catquest",
+      "100361": "catquest",
+      "100362": "catquest",
+      "100363": "catquest"
     },
     "finishers": {
       "2": "catquest",
@@ -9432,7 +9455,7 @@
       "8313": "catquest",
       "8314": "catquest",
       "8315": "catquest",
-      "8316": "wayfarer",
+      "8316": "catquest",
       "8317": "catquest",
       "8318": "catquest",
       "8319": "catquest",
@@ -9474,12 +9497,12 @@
       "8373": "catquest",
       "8374": "catquest",
       "8375": "catquest",
-      "8376": "wayfarer",
+      "8376": "catquest",
       "8377": "wayfarer",
       "8378": "wayfarer",
       "8379": "wayfarer",
       "8380": "wayfarer",
-      "8381": "wayfarer",
+      "8381": "catquest",
       "8382": "wayfarer",
       "8383": "catquest",
       "8384": "catquest",
@@ -10278,7 +10301,7 @@
       "9664": "catquest",
       "9665": "catquest",
       "60860": "catquest",
-      "60870": "pins",
+      "60870": "catquest",
       "65593": "catquest",
       "65597": "catquest",
       "65601": "catquest",
@@ -10405,7 +10428,7 @@
       "81787": "pins",
       "81788": "pins",
       "81789": "pins",
-      "81790": "pins",
+      "81790": "catquest",
       "81817": "pins",
       "81820": "pins",
       "81826": "pins",
@@ -10438,12 +10461,12 @@
       "81872": "pins",
       "81873": "pins",
       "81874": "pins",
-      "81885": "pins",
+      "81885": "catquest",
       "81900": "catquest",
       "81917": "catquest",
-      "81919": "wayfarer",
+      "81919": "catquest",
       "81924": "catquest",
-      "81944": "pins",
+      "81944": "catquest",
       "81947": "catquest",
       "81949": "catquest",
       "81952": "catquest",
@@ -10451,10 +10474,10 @@
       "81954": "catquest",
       "81955": "catquest",
       "81956": "catquest",
-      "82062": "pins",
+      "82062": "catquest",
       "82068": "pins",
       "82084": "catquest",
-      "82135": "pins",
+      "82135": "catquest",
       "82208": "catquest",
       "82656": "pins",
       "82657": "pins",
@@ -10465,69 +10488,74 @@
       "84137": "catquest",
       "84138": "catquest",
       "84146": "pins",
-      "84147": "pins",
-      "84148": "pins",
-      "84149": "pins",
+      "84147": "catquest",
+      "84148": "catquest",
+      "84149": "catquest",
       "84150": "catquest",
-      "84151": "pins",
-      "84152": "pins",
-      "84153": "pins",
+      "84151": "catquest",
+      "84152": "catquest",
+      "84153": "catquest",
       "84154": "catquest",
-      "84155": "pins",
-      "84156": "pins",
-      "84157": "pins",
-      "84158": "pins",
-      "84159": "pins",
+      "84155": "catquest",
+      "84156": "catquest",
+      "84157": "catquest",
+      "84158": "catquest",
+      "84159": "catquest",
       "84160": "catquest",
-      "84161": "pins",
-      "84162": "pins",
-      "84163": "pins",
-      "84164": "pins",
-      "84165": "pins",
-      "84166": "pins",
-      "84167": "pins",
-      "84168": "pins",
-      "84169": "pins",
-      "84170": "pins",
-      "84171": "pins",
-      "84172": "pins",
-      "84173": "pins",
-      "84174": "pins",
-      "84175": "pins",
-      "84176": "pins",
-      "84177": "pins",
-      "84178": "pins",
-      "84179": "pins",
-      "84180": "pins",
-      "84181": "pins",
-      "84182": "pins",
-      "84183": "pins",
-      "84184": "pins",
+      "84161": "catquest",
+      "84162": "catquest",
+      "84163": "catquest",
+      "84164": "catquest",
+      "84165": "catquest",
+      "84166": "catquest",
+      "84167": "catquest",
+      "84168": "catquest",
+      "84169": "catquest",
+      "84170": "catquest",
+      "84171": "catquest",
+      "84172": "catquest",
+      "84173": "catquest",
+      "84174": "catquest",
+      "84175": "catquest",
+      "84176": "catquest",
+      "84177": "catquest",
+      "84178": "catquest",
+      "84179": "catquest",
+      "84180": "catquest",
+      "84181": "catquest",
+      "84182": "catquest",
+      "84183": "catquest",
+      "84184": "catquest",
       "84186": "pins",
-      "84187": "pins",
-      "84188": "pins",
-      "84189": "pins",
-      "84190": "pins",
-      "84191": "pins",
-      "84192": "pins",
+      "84187": "catquest",
+      "84188": "catquest",
+      "84189": "catquest",
+      "84190": "catquest",
+      "84191": "catquest",
+      "84192": "catquest",
       "84193": "pins",
-      "84194": "pins",
-      "84195": "pins",
-      "84196": "pins",
+      "84194": "catquest",
+      "84195": "catquest",
+      "84196": "catquest",
+      "84197": "catquest",
+      "84198": "catquest",
       "84200": "pins",
       "84202": "pins",
-      "84203": "pins",
-      "84208": "pins",
-      "84210": "pins",
+      "84203": "catquest",
+      "84205": "catquest",
+      "84206": "catquest",
+      "84207": "catquest",
+      "84208": "catquest",
+      "84210": "catquest",
       "84211": "catquest",
-      "84212": "pins",
+      "84212": "catquest",
       "84213": "pins",
       "84318": "catquest",
       "84319": "catquest",
-      "84330": "pins",
+      "84330": "catquest",
       "84332": "pins",
       "84377": "catquest",
-      "84394": "pins",
+      "84394": "catquest",
       "84395": "catquest",
       "84396": "catquest",
       "84397": "catquest",
@@ -10605,7 +10633,7 @@
       "90647": "catquest",
       "90702": "catquest",
       "90750": "catquest",
-      "90789": "pins",
+      "90789": "catquest",
       "90813": "catquest",
       "90854": "catquest",
       "90865": "catquest",
@@ -10624,7 +10652,7 @@
       "91538": "catquest",
       "91547": "catquest",
       "91548": "catquest",
-      "91564": "wayfarer",
+      "91564": "catquest",
       "91568": "catquest",
       "91569": "catquest",
       "91607": "catquest",
@@ -10697,6 +10725,7 @@
       "92066": "catquest",
       "92069": "catquest",
       "92070": "catquest",
+      "92094": "catquest",
       "92100": "pins",
       "92101": "pins",
       "92102": "catquest",
@@ -10811,7 +10840,7 @@
       "92751": "catquest",
       "92752": "catquest",
       "92753": "catquest",
-      "92754": "wayfarer",
+      "92754": "catquest",
       "92755": "catquest",
       "92811": "catquest",
       "92812": "catquest",
@@ -10849,7 +10878,7 @@
       "92959": "catquest",
       "92960": "catquest",
       "93016": "catquest",
-      "93030": "wayfarer",
+      "93030": "catquest",
       "93034": "catquest",
       "93035": "catquest",
       "93036": "catquest",
@@ -11037,12 +11066,12 @@
       "94270": "catquest",
       "94271": "catquest",
       "94272": "catquest",
-      "94273": "pins",
+      "94273": "catquest",
       "94274": "catquest",
       "94275": "catquest",
       "94276": "catquest",
       "94277": "catquest",
-      "94278": "pins",
+      "94278": "catquest",
       "94279": "catquest",
       "94280": "catquest",
       "94281": "catquest",
@@ -11063,7 +11092,7 @@
       "94296": "catquest",
       "94297": "catquest",
       "94298": "catquest",
-      "94299": "pins",
+      "94299": "catquest",
       "94300": "catquest",
       "94301": "catquest",
       "94302": "catquest",
@@ -11078,37 +11107,46 @@
       "94311": "catquest",
       "94312": "catquest",
       "94313": "catquest",
-      "94314": "pins",
+      "94314": "catquest",
       "94315": "catquest",
       "94316": "catquest",
       "94317": "catquest",
-      "94318": "pins",
+      "94318": "catquest",
       "94319": "catquest",
-      "94320": "pins",
+      "94320": "catquest",
       "94322": "catquest",
-      "94323": "pins",
+      "94323": "catquest",
       "94324": "catquest",
+      "94325": "catquest",
       "94326": "catquest",
-      "94327": "pins",
+      "94327": "catquest",
       "94328": "catquest",
-      "94333": "pins",
-      "94334": "pins",
+      "94329": "catquest",
+      "94330": "catquest",
+      "94331": "catquest",
+      "94332": "catquest",
+      "94333": "catquest",
+      "94334": "catquest",
       "94335": "catquest",
-      "94336": "pins",
-      "94337": "pins",
-      "94339": "pins",
-      "94340": "pins",
-      "94341": "pins",
+      "94336": "catquest",
+      "94337": "catquest",
+      "94338": "catquest",
+      "94339": "catquest",
+      "94340": "catquest",
+      "94341": "catquest",
+      "94342": "catquest",
+      "94344": "catquest",
       "94346": "catquest",
       "94347": "catquest",
       "94348": "catquest",
+      "94349": "catquest",
       "94350": "catquest",
-      "94351": "pins",
-      "94352": "pins",
-      "94353": "pins",
+      "94351": "catquest",
+      "94352": "catquest",
+      "94353": "catquest",
       "94354": "catquest",
-      "94355": "pins",
-      "94356": "pins",
+      "94355": "catquest",
+      "94356": "catquest",
       "94358": "catquest",
       "94359": "pins",
       "94360": "catquest",
@@ -11116,7 +11154,7 @@
       "94373": "catquest",
       "94374": "catquest",
       "94375": "catquest",
-      "94399": "pins",
+      "94399": "catquest",
       "94411": "catquest",
       "94413": "catquest",
       "94414": "catquest",
@@ -11189,7 +11227,7 @@
       "94774": "catquest",
       "94775": "catquest",
       "94776": "pins",
-      "94777": "pins",
+      "94777": "catquest",
       "94779": "pins",
       "94782": "catquest",
       "94789": "catquest",
@@ -11406,9 +11444,9 @@
       "95748": "catquest",
       "95753": "catquest",
       "95766": "catquest",
-      "95769": "pins",
+      "95769": "catquest",
       "95770": "catquest",
-      "95771": "pins",
+      "95771": "catquest",
       "95772": "catquest",
       "95773": "catquest",
       "95774": "catquest",
@@ -11418,7 +11456,7 @@
       "95787": "catquest",
       "95788": "catquest",
       "95789": "catquest",
-      "95790": "pins",
+      "95790": "catquest",
       "95791": "catquest",
       "95792": "catquest",
       "95793": "catquest",
@@ -11437,7 +11475,7 @@
       "95885": "pins",
       "95912": "catquest",
       "95913": "catquest",
-      "95924": "pins",
+      "95924": "catquest",
       "95925": "catquest",
       "95926": "catquest",
       "95928": "catquest",
@@ -11483,7 +11521,7 @@
       "96063": "catquest",
       "96067": "catquest",
       "96075": "catquest",
-      "96076": "wayfarer",
+      "96076": "catquest",
       "96077": "catquest",
       "96078": "catquest",
       "96081": "catquest",
@@ -11491,7 +11529,7 @@
       "96083": "catquest",
       "96084": "catquest",
       "96085": "catquest",
-      "96088": "pins",
+      "96088": "catquest",
       "96101": "catquest",
       "96102": "catquest",
       "96103": "catquest",
@@ -11550,13 +11588,14 @@
       "96435": "pins",
       "96438": "pins",
       "96449": "catquest",
-      "96476": "pins",
+      "96476": "catquest",
       "96494": "catquest",
       "96529": "catquest",
       "96550": "catquest",
       "96558": "pins",
       "96559": "catquest",
       "96561": "pins",
+      "96601": "catquest",
       "96602": "catquest",
       "96603": "catquest",
       "96604": "catquest",
@@ -11620,10 +11659,12 @@
       "96897": "catquest",
       "96898": "catquest",
       "96899": "catquest",
-      "96912": "wayfarer",
-      "96913": "wayfarer",
-      "96914": "wayfarer",
-      "96915": "pins",
+      "96912": "catquest",
+      "96913": "catquest",
+      "96914": "catquest",
+      "96915": "catquest",
+      "96916": "catquest",
+      "96917": "catquest",
       "96930": "catquest",
       "96931": "catquest",
       "96939": "catquest",
@@ -11670,8 +11711,8 @@
       "97074": "catquest",
       "97119": "catquest",
       "97130": "catquest",
-      "97168": "pins",
-      "97169": "pins",
+      "97168": "catquest",
+      "97169": "catquest",
       "97170": "catquest",
       "97171": "catquest",
       "97173": "catquest",
@@ -11699,6 +11740,7 @@
       "97223": "catquest",
       "97225": "catquest",
       "97234": "catquest",
+      "97235": "catquest",
       "97236": "catquest",
       "97237": "catquest",
       "97242": "catquest",
@@ -11713,7 +11755,8 @@
       "97263": "catquest",
       "97264": "catquest",
       "97265": "catquest",
-      "97270": "pins",
+      "97267": "catquest",
+      "97270": "catquest",
       "97275": "catquest",
       "97277": "catquest",
       "97279": "catquest",
@@ -11739,12 +11782,15 @@
       "97403": "catquest",
       "97404": "catquest",
       "97405": "catquest",
-      "97411": "pins",
-      "97412": "pins",
+      "97411": "catquest",
+      "97412": "catquest",
+      "97413": "catquest",
       "97420": "catquest",
       "97446": "pins",
-      "97447": "pins",
-      "97448": "pins",
+      "97447": "catquest",
+      "97448": "catquest",
+      "97449": "catquest",
+      "97450": "catquest",
       "97453": "catquest",
       "97485": "catquest",
       "97490": "catquest",
@@ -11789,7 +11835,7 @@
       "97927": "catquest",
       "97928": "catquest",
       "97929": "catquest",
-      "97930": "pins",
+      "97930": "catquest",
       "97931": "catquest",
       "97932": "catquest",
       "97933": "catquest",
@@ -11934,14 +11980,15 @@
       "98476": "catquest",
       "98477": "catquest",
       "98512": "catquest",
-      "98517": "pins",
-      "98529": "pins",
+      "98517": "catquest",
+      "98529": "catquest",
       "98545": "catquest",
       "98574": "catquest",
       "98575": "catquest",
       "98576": "catquest",
       "98581": "catquest",
       "98601": "catquest",
+      "98685": "catquest",
       "98731": "catquest",
       "98738": "catquest",
       "98739": "catquest",
@@ -11952,18 +11999,18 @@
       "98888": "catquest",
       "98889": "catquest",
       "98890": "catquest",
-      "98891": "pins",
-      "98892": "pins",
-      "98893": "pins",
-      "98894": "pins",
+      "98891": "catquest",
+      "98892": "catquest",
+      "98893": "catquest",
+      "98894": "catquest",
       "98895": "catquest",
       "98896": "catquest",
       "98897": "catquest",
       "98898": "catquest",
       "98899": "catquest",
-      "98900": "pins",
-      "98901": "pins",
-      "98902": "pins",
+      "98900": "catquest",
+      "98901": "catquest",
+      "98902": "catquest",
       "98903": "catquest",
       "98904": "catquest",
       "98905": "catquest",
@@ -11972,7 +12019,9 @@
       "98908": "catquest",
       "98910": "catquest",
       "98911": "pins",
+      "98912": "catquest",
       "98913": "catquest",
+      "98919": "catquest",
       "99046": "catquest",
       "99047": "catquest",
       "99048": "catquest",
@@ -12007,43 +12056,48 @@
       "99160": "catquest",
       "99161": "catquest",
       "99162": "catquest",
-      "99187": "pins",
+      "99187": "catquest",
       "99191": "catquest",
       "99192": "catquest",
       "99193": "catquest",
       "99194": "catquest",
-      "99195": "pins",
+      "99195": "catquest",
       "99196": "catquest",
       "99197": "catquest",
-      "99198": "pins",
-      "99199": "pins",
-      "99200": "pins",
-      "99201": "pins",
-      "99202": "pins",
-      "99203": "pins",
-      "99204": "pins",
-      "99205": "pins",
-      "99206": "pins",
+      "99198": "catquest",
+      "99199": "catquest",
+      "99200": "catquest",
+      "99201": "catquest",
+      "99202": "catquest",
+      "99203": "catquest",
+      "99204": "catquest",
+      "99205": "catquest",
+      "99206": "catquest",
       "99207": "pins",
-      "99208": "pins",
-      "99209": "pins",
-      "99210": "pins",
-      "99211": "pins",
+      "99208": "catquest",
+      "99209": "catquest",
+      "99210": "catquest",
+      "99211": "catquest",
       "99212": "pins",
-      "99213": "pins",
-      "99214": "pins",
-      "99215": "pins",
-      "99216": "pins",
+      "99213": "catquest",
+      "99214": "catquest",
+      "99215": "catquest",
+      "99216": "catquest",
       "99217": "pins",
-      "99218": "pins",
+      "99218": "catquest",
       "99233": "catquest",
       "99257": "catquest",
       "99258": "catquest",
       "99260": "catquest",
       "99267": "catquest",
+      "99367": "catquest",
       "99411": "catquest",
       "99435": "catquest",
-      "99670": "catquest"
+      "99670": "catquest",
+      "100360": "catquest",
+      "100361": "catquest",
+      "100362": "catquest",
+      "100363": "catquest"
     },
     "npcs": {
       "6": {
@@ -14575,7 +14629,7 @@
       },
       "2614": {
         "displayID": "wayfarer",
-        "name": "wayfarer"
+        "name": "catquest"
       },
       "2616": {
         "displayID": "catquest",
@@ -15547,6 +15601,9 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "3344": {
+        "name": "catquest"
+      },
       "3345": {
         "displayID": "catquest",
         "name": "catquest"
@@ -16506,6 +16563,10 @@
         "name": "catquest"
       },
       "4586": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
+      "4593": {
         "displayID": "catquest",
         "name": "catquest"
       },
@@ -19140,6 +19201,10 @@
         "sex": "wayfarer-voice",
         "name": "catquest"
       },
+      "10993": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
       "11016": {
         "displayID": "catquest",
         "name": "catquest"
@@ -19295,6 +19360,14 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "11183": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
+      "11185": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
       "11188": {
         "displayID": "catquest",
         "name": "catquest"
@@ -19444,9 +19517,17 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "11705": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
       "11706": {
         "displayID": "catquest",
         "name": "wayfarer"
+      },
+      "11707": {
+        "displayID": "catquest",
+        "name": "catquest"
       },
       "11711": {
         "displayID": "catquest",
@@ -19658,6 +19739,10 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "12024": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
       "12029": {
         "displayID": "catquest",
         "name": "catquest"
@@ -19839,6 +19924,10 @@
         "name": "catquest"
       },
       "12944": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
+      "12956": {
         "displayID": "catquest",
         "name": "catquest"
       },
@@ -20612,6 +20701,10 @@
         "name": "catquest"
       },
       "15174": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
+      "15175": {
         "displayID": "catquest",
         "name": "catquest"
       },
@@ -21540,6 +21633,10 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "17249": {
+        "displayID": "catquest",
+        "name": "catquest"
+      },
       "17804": {
         "displayID": "catquest",
         "name": "catquest"
@@ -21578,6 +21675,9 @@
       },
       "185317": {
         "displayID": "catquest",
+        "name": "catquest"
+      },
+      "205153": {
         "name": "catquest"
       },
       "205729": {
@@ -21622,6 +21722,9 @@
         "name": "catquest"
       },
       "214208": {
+        "name": "catquest"
+      },
+      "214529": {
         "name": "catquest"
       },
       "214589": {
@@ -21893,7 +21996,7 @@
         "race": "verified-appearance",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "235909": {
         "race": "catquest-voice",
@@ -21905,15 +22008,15 @@
         "race": "verified-appearance",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "236770": {
-        "race": "wayfarer-voice",
+        "race": "catquest-voice",
         "sex": "unsexed-creature-category",
         "name": "catquest"
       },
       "237007": {
-        "race": "wayfarer-voice",
+        "race": "catquest-voice",
         "sex": "unsexed-creature-category",
         "name": "catquest"
       },
@@ -22091,7 +22194,7 @@
         "displayID": "verified-supplement",
         "race": "verified-appearance",
         "sex": "verified-appearance",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "248242": {
         "displayID": "catquest",
@@ -22145,7 +22248,7 @@
         "sex": "catquest-voice",
         "displayID": "verified-supplement",
         "race": "verified-appearance",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "248463": {
         "displayID": "catquest",
@@ -22171,7 +22274,7 @@
         "race": "verified-appearance",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "249234": {
         "displayID": "verified-supplement",
@@ -22199,11 +22302,12 @@
         "race": "verified-appearance",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "249855": {
-        "race": "wayfarer-voice",
-        "sex": "unsexed-creature-category"
+        "race": "catquest-voice",
+        "sex": "unsexed-creature-category",
+        "name": "catquest"
       },
       "249968": {
         "displayID": "verified-supplement",
@@ -22458,6 +22562,9 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "253097": {
+        "name": "catquest"
+      },
       "253136": {
         "displayID": "catquest",
         "race": "wayfarer-voice",
@@ -22475,6 +22582,9 @@
         "race": "wayfarer-voice",
         "sex": "wayfarer-voice",
         "name": "wayfarer"
+      },
+      "253163": {
+        "name": "catquest"
       },
       "253166": {
         "name": "catquest"
@@ -22572,12 +22682,15 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "254644": {
+        "name": "catquest"
+      },
       "254656": {
         "displayID": "catquest",
         "name": "wayfarer"
       },
       "254674": {
-        "race": "wayfarer-voice",
+        "race": "catquest-voice",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
         "name": "wayfarer"
@@ -22587,6 +22700,9 @@
         "name": "catquest"
       },
       "254770": {
+        "name": "catquest"
+      },
+      "254775": {
         "name": "catquest"
       },
       "254915": {
@@ -22634,11 +22750,11 @@
       },
       "255683": {
         "displayID": "verified-supplement",
-        "name": "wayfarer"
+        "name": "catquest"
       },
       "255693": {
         "displayID": "verified-supplement",
-        "name": "wayfarer"
+        "name": "catquest"
       },
       "255829": {
         "displayID": "catquest",
@@ -22749,7 +22865,7 @@
         "race": "verified-appearance",
         "displayID": "verified-supplement",
         "sex": "unsexed-creature-category",
-        "name": "wayfarer"
+        "name": "catquest"
       },
       "257006": {
         "displayID": "verified-supplement",
@@ -22865,12 +22981,15 @@
         "displayID": "verified-supplement",
         "name": "catquest"
       },
+      "257673": {
+        "name": "catquest"
+      },
       "257743": {
         "name": "catquest"
       },
       "257753": {
         "displayID": "verified-supplement",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "257808": {
         "displayID": "catquest",
@@ -23039,7 +23158,7 @@
       },
       "259695": {
         "displayID": "verified-supplement",
-        "name": "wayfarer"
+        "name": "catquest"
       },
       "259842": {
         "displayID": "catquest",
@@ -23092,7 +23211,7 @@
         "displayID": "verified-supplement",
         "race": "verified-appearance",
         "sex": "verified-appearance",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "260386": {
         "displayID": "verified-supplement",
@@ -23161,12 +23280,24 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "261992": {
+        "name": "catquest"
+      },
+      "261998": {
+        "name": "catquest"
+      },
       "262016": {
+        "name": "catquest"
+      },
+      "262024": {
         "name": "catquest"
       },
       "262031": {
         "displayID": "verified-supplement",
         "name": "wayfarer"
+      },
+      "262033": {
+        "name": "catquest"
       },
       "262041": {
         "name": "catquest"
@@ -23239,7 +23370,7 @@
         "displayID": "verified-supplement",
         "race": "verified-appearance",
         "sex": "verified-appearance",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "263569": {
         "name": "catquest"
@@ -23259,7 +23390,7 @@
         "race": "wayfarer-voice",
         "sex": "wayfarer-voice",
         "displayID": "verified-supplement",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "263930": {
         "displayID": "catquest",
@@ -23445,6 +23576,9 @@
         "displayID": "catquest",
         "name": "catquest"
       },
+      "266861": {
+        "name": "catquest"
+      },
       "266881": {
         "displayID": "catquest",
         "name": "catquest"
@@ -23475,7 +23609,7 @@
       },
       "267113": {
         "displayID": "verified-supplement",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "267118": {
         "displayID": "catquest",
@@ -23489,7 +23623,7 @@
         "race": "manual-npc-category",
         "sex": "manual-npc-category",
         "displayID": "verified-supplement",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "267214": {
         "displayID": "catquest",
@@ -23615,7 +23749,7 @@
         "displayID": "verified-supplement",
         "race": "verified-appearance",
         "sex": "verified-appearance",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "267674": {
         "displayID": "catquest",
@@ -24028,7 +24162,7 @@
       },
       "278305": {
         "displayID": "verified-supplement",
-        "name": "verified-supplement"
+        "name": "catquest"
       },
       "900005851": {
         "name": "catquest"
@@ -25518,7 +25652,7 @@
       "selected": "pins",
       "selectedNPC": false,
       "rejected": "catquest",
-      "rejectedNPC": false
+      "rejectedNPC": 253139
     },
     {
       "questId": 93227,
@@ -25607,6 +25741,14 @@
       "selectedNPC": false,
       "rejected": "catquest",
       "rejectedNPC": 211033
+    },
+    {
+      "questId": 98517,
+      "role": "givers",
+      "selected": "pins",
+      "selectedNPC": false,
+      "rejected": "catquest",
+      "rejectedNPC": 3344
     },
     {
       "questId": 109,
@@ -25735,6 +25877,14 @@
       "selectedNPC": false,
       "rejected": "wayfarer",
       "rejectedNPC": 913
+    },
+    {
+      "questId": 1642,
+      "role": "givers",
+      "selected": "catquest",
+      "selectedNPC": 6171,
+      "rejected": "wayfarer",
+      "rejectedNPC": false
     },
     {
       "questId": 1684,
@@ -26017,14 +26167,6 @@
       "rejectedNPC": false
     },
     {
-      "questId": 7790,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": 270191,
-      "rejected": "wayfarer",
-      "rejectedNPC": false
-    },
-    {
       "questId": 8151,
       "role": "givers",
       "selected": "pins",
@@ -26193,6 +26335,14 @@
       "rejectedNPC": false
     },
     {
+      "questId": 82062,
+      "role": "givers",
+      "selected": "catquest",
+      "selectedNPC": 222530,
+      "rejected": "wayfarer",
+      "rejectedNPC": false
+    },
+    {
       "questId": 82084,
       "role": "givers",
       "selected": "pins",
@@ -26201,52 +26351,12 @@
       "rejectedNPC": 211022
     },
     {
-      "questId": 84211,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": 218236,
-      "rejected": "wayfarer",
-      "rejectedNPC": false
-    },
-    {
-      "questId": 84212,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": 228216,
-      "rejected": "wayfarer",
-      "rejectedNPC": false
-    },
-    {
-      "questId": 86746,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 235903
-    },
-    {
-      "questId": 91737,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 4046
-    },
-    {
       "questId": 91882,
       "role": "givers",
       "selected": "catquest",
       "selectedNPC": false,
       "rejected": "wayfarer",
       "rejectedNPC": 7826
-    },
-    {
-      "questId": 92519,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 12920
     },
     {
       "questId": 92698,
@@ -26457,44 +26567,12 @@
       "rejectedNPC": 5396
     },
     {
-      "questId": 93362,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 254578
-    },
-    {
-      "questId": 93404,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 254674
-    },
-    {
       "questId": 93459,
       "role": "givers",
       "selected": "catquest",
       "selectedNPC": 254151,
       "rejected": "wayfarer",
       "rejectedNPC": false
-    },
-    {
-      "questId": 93546,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 254717
-    },
-    {
-      "questId": 93594,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 254578
     },
     {
       "questId": 93791,
@@ -26641,14 +26719,6 @@
       "rejectedNPC": false
     },
     {
-      "questId": 96060,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 254717
-    },
-    {
       "questId": 96222,
       "role": "givers",
       "selected": "catquest",
@@ -26743,14 +26813,6 @@
       "selectedNPC": 900121013,
       "rejected": "wayfarer",
       "rejectedNPC": 5642
-    },
-    {
-      "questId": 97378,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "wayfarer",
-      "rejectedNPC": 3441
     },
     {
       "questId": 97420,
@@ -27025,6 +27087,14 @@
       "rejectedNPC": 14566
     },
     {
+      "questId": 7790,
+      "role": "givers",
+      "selected": "catquest",
+      "selectedNPC": false,
+      "rejected": "pins",
+      "rejectedNPC": 270191
+    },
+    {
       "questId": 8575,
       "role": "givers",
       "selected": "catquest",
@@ -27089,20 +27159,28 @@
       "rejectedNPC": 6176
     },
     {
+      "questId": 84211,
+      "role": "givers",
+      "selected": "catquest",
+      "selectedNPC": false,
+      "rejected": "pins",
+      "rejectedNPC": 218236
+    },
+    {
+      "questId": 84212,
+      "role": "givers",
+      "selected": "catquest",
+      "selectedNPC": false,
+      "rejected": "pins",
+      "rejectedNPC": 228216
+    },
+    {
       "questId": 86585,
       "role": "givers",
       "selected": "catquest",
       "selectedNPC": false,
       "rejected": "pins",
       "rejectedNPC": 269153
-    },
-    {
-      "questId": 86746,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 235903
     },
     {
       "questId": 87494,
@@ -27137,28 +27215,12 @@
       "rejectedNPC": 247449
     },
     {
-      "questId": 91737,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 4046
-    },
-    {
       "questId": 91882,
       "role": "givers",
       "selected": "catquest",
       "selectedNPC": false,
       "rejected": "pins",
       "rejectedNPC": 7826
-    },
-    {
-      "questId": 92519,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 12920
     },
     {
       "questId": 92754,
@@ -27273,28 +27335,12 @@
       "rejectedNPC": 253851
     },
     {
-      "questId": 93362,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 254578
-    },
-    {
       "questId": 93383,
       "role": "givers",
       "selected": "catquest",
       "selectedNPC": false,
       "rejected": "pins",
       "rejectedNPC": 254644
-    },
-    {
-      "questId": 93404,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 254674
     },
     {
       "questId": 93429,
@@ -27327,22 +27373,6 @@
       "selectedNPC": 900121006,
       "rejected": "pins",
       "rejectedNPC": 11863
-    },
-    {
-      "questId": 93546,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 254717
-    },
-    {
-      "questId": 93594,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 254578
     },
     {
       "questId": 93678,
@@ -27465,14 +27495,6 @@
       "rejectedNPC": 263316
     },
     {
-      "questId": 96060,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 254717
-    },
-    {
       "questId": 96103,
       "role": "givers",
       "selected": "catquest",
@@ -27529,14 +27551,6 @@
       "rejectedNPC": 29049
     },
     {
-      "questId": 96987,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 268743
-    },
-    {
       "questId": 97047,
       "role": "givers",
       "selected": "catquest",
@@ -27575,14 +27589,6 @@
       "selectedNPC": 900121010,
       "rejected": "pins",
       "rejectedNPC": 268992
-    },
-    {
-      "questId": 97378,
-      "role": "givers",
-      "selected": "catquest",
-      "selectedNPC": false,
-      "rejected": "pins",
-      "rejectedNPC": 3441
     },
     {
       "questId": 97420,
@@ -29349,6 +29355,14 @@
       "role": "finishers",
       "selected": "catquest",
       "selectedNPC": 332,
+      "rejected": "pins",
+      "rejectedNPC": false
+    },
+    {
+      "questId": 84394,
+      "role": "finishers",
+      "selected": "catquest",
+      "selectedNPC": 5497,
       "rejected": "pins",
       "rejectedNPC": false
     },

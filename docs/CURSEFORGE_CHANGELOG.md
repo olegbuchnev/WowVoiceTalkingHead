@@ -1,17 +1,15 @@
-## 1.4.10-forever
+## 1.4.11-forever
 
 ### Изменения
 
-- Обновлены данные и совместимость с WayfarerRU 1.3.0 и голосовыми пакетами 3.5.0: тексты заданий, сведения о NPC и индексы озвучки.
-- Добавлены 116 недостающих обликов NPC, подтверждённых по Wowhead. Уточнены раса, пол и распределение персонажей по группам рейтинга.
-- Добавлены группы «Дриады — женский голос», «Гноллы — мужской голос» и «Гарпии — женский голос» с портретами представителей.
-- Обновлён встроенный рейтинг озвучки по голосам сообщества. Теперь он содержит 41 группу.
+- Исправлено завершение анимации 3D-портрета: персонаж продолжает говорить до конца звука, после чего окно затухает без резкого переключения позы.
+- Обновлены данные для CatQuest 2.0.8 и CatQuest_Voices 2.2.0: тексты заданий, сведения о NPC, индексы озвучки и длительности записей.
+- Обновлён встроенный рейтинг озвучки по последним голосам сообщества.
 
 ---
 
 ### Changes
 
-- Updated data and compatibility for WayfarerRU 1.3.0 and voice packs 3.5.0, including quest texts, NPC information, and voice indexes.
-- Added 116 missing NPC appearances verified against Wowhead. Refined NPC race, gender, and voice ranking group assignments.
-- Added female dryad, male gnoll, and female harpy ranking groups with representative portraits.
-- Refreshed the built-in voice ranking with community votes. It now contains 41 groups.
+- Fixed the end of the 3D portrait animation: the character keeps talking until the audio ends, then the window fades out without an abrupt pose change.
+- Updated data for CatQuest 2.0.8 and CatQuest_Voices 2.2.0, including quest texts, NPC information, voice indexes, and recording durations.
+- Refreshed the built-in voice ranking with the latest community votes.

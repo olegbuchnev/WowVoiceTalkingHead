@@ -1,5 +1,29 @@
 # Timeweb Cloud deployment
 
+## CatQuest 2.0.8 / Voices 2.2.0 (deployed 2026-12-17)
+
+Published 4,896 comparisons and 13,776 recording identities, including 138 new
+comparisons. Staged 424 new audio identities directly from installed libraries;
+existing identities retain their paths. Updated the API speaker registry while
+retaining the web image and 41 ranking groups. All 1,699 votes and 1,552 existing
+comparison rows were preserved; SQLite integrity, schema and health passed.
+
+Full offline model verification: 1,623/1,624 ready, only the existing quest 97290
+missing-camera fallback. Transferred 37 additional model files and installed
+422 verified optimized models; zero unsupported or failed packs.
+
+Backup: `/srv/talkinghead/backups/catquest-20261217-20261217-002048`.
+API image: `talkinghead-vote-server:catquest-20261217`. Rollback restores the
+backed-up catalogues/model manifests and the `before-catquest-20261217` API image,
+preserving live votes and added audio. Evidence:
+`artifacts/voice-vote-deploy/updates/catquest-20261217/`.
+See the [import and validation report](../../docs/internal/catquest-2026-12-17.md).
+Public Firefox checks passed catalogue equality, audio playback/hashes and seven
+new portraits; no production test votes. The first portrait timed out once,
+then passed an isolated diagnostic and the complete repeated browser check.
+Final addon ranking: `2026-12-17T00:24:51.981931690Z`, 41 groups, installed into
+Forever with all 46 non-TOC source files verified byte-for-byte.
+
 ## Completed Wowhead evidence collection (deployed 2026-11-30)
 
 All 116 requested NPC pages are verified; imported the remaining 82 appearances.

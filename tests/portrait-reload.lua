@@ -54,7 +54,7 @@ assert(not model.paused)
 model.scripts.OnAnimFinished(model)
 WowVoice:FinishTalkingHead(true)
 head.scripts.OnUpdate()
-assert(model.animation == 0)
+assert(model.animation == 0 and model.doBlend and model.talkSettled)
 WowVoice:Silence()
 model.CompleteLoad, model.HasAnimation, model.SetAnimation = completeLoad, hasAnimation, setAnimation
 print('PASS: cold reload recovers native animation reset, late talking data and completed loops without disturbing scale preview, fade or audio')
